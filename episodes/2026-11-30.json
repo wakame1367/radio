@@ -1,0 +1,275 @@
+{
+  "format": "radio/episode-1",
+  "date": "2026-11-30",
+  "title": "11月30日のネットニュース",
+  "opening": [
+    {
+      "say": "おはようございます。11月30日の朝のニュースをお届けします。今日は6件の話題です。",
+      "show": "おはようございます。11月30日の朝のニュースをお届けします。今日は6件の話題です。"
+    }
+  ],
+  "news": [
+    {
+      "label": "薩摩川内警察署",
+      "points": [
+        "Google Trends JP",
+        "trends.google.com"
+      ],
+      "lines": [
+        {
+          "say": "1件目。薩摩川内警察署。",
+          "show": "薩摩川内警察署"
+        }
+      ],
+      "url": "https://trends.google.com/trending/rss?geo=JP",
+      "link": {
+        "url": "https://trends.google.com/trending/rss?geo=JP",
+        "title": "薩摩川内警察署",
+        "site": "trends.google.com"
+      }
+    },
+    {
+      "label": "広末涼子",
+      "points": [
+        "Google Trends JP",
+        "trends.google.com"
+      ],
+      "lines": [
+        {
+          "say": "2件目。広末涼子。",
+          "show": "広末涼子"
+        }
+      ],
+      "url": "https://trends.google.com/trending/rss?geo=JP",
+      "link": {
+        "url": "https://trends.google.com/trending/rss?geo=JP",
+        "title": "広末涼子",
+        "site": "trends.google.com"
+      }
+    },
+    {
+      "label": "学校法人同志社の八田英二理事長が…",
+      "points": [
+        "はてなブックマーク 総合",
+        "www.sankei.com"
+      ],
+      "lines": [
+        {
+          "say": "3件目。学校法人同志社の八田英二理事長が遺族に謝罪 辺野古転覆事故、保護者向け説明会に初出席。",
+          "show": "学校法人同志社の八田英二理事長が遺族に謝罪 辺野古転覆事故、保護者向け説明会に初出席"
+        },
+        {
+          "say": "沖縄県名護市辺野古沖で船2隻が転覆し、同志社国際高校（京都府京田辺市）2年の武石知華さん＝当時（17）＝ら2人が死亡した事故を巡り、高校を運営する学校法人同志社の八田英二理事長が2…",
+          "show": "沖縄県名護市辺野古沖で船2隻が転覆し、同志社国際高校（京都府京田辺市）2年の武石知華さん＝当時（17）＝ら2人が死亡した事故を巡り、高校を運営する学校法人同志社の八田英二理事長が2…"
+        }
+      ],
+      "url": "https://www.sankei.com/article/20261129-FCPLO5CRTNLBZEOCXKUGTDFGBQ/",
+      "link": {
+        "url": "https://www.sankei.com/article/20261129-FCPLO5CRTNLBZEOCXKUGTDFGBQ/",
+        "title": "学校法人同志社の八田英二理事長が遺族に謝罪 辺野古転覆事故、保護者向け説明会に初出席",
+        "site": "www.sankei.com"
+      }
+    },
+    {
+      "label": "AIがインターネットの安全性を支…",
+      "points": [
+        "GIGAZINE",
+        "gigazine.net"
+      ],
+      "lines": [
+        {
+          "say": "4件目。AIがインターネットの安全性を支える暗号技術を突破したとのうわさが研究者の間で広がる、著名な暗号学者らが検証組織を結成。",
+          "show": "AIがインターネットの安全性を支える暗号技術を突破したとのうわさが研究者の間で広がる、著名な暗号学者らが検証組織を結成"
+        },
+        {
+          "say": "AIによる数学上の難問の解決が相次ぐ中、コンピューター科学者のスコット・アーロンソン氏が OpenAIやAnthropicなどのAI開発企業が暗号解析に関する重大な研究成果を未公表…",
+          "show": "AIによる数学上の難問の解決が相次ぐ中、コンピューター科学者のスコット・アーロンソン氏が「OpenAIやAnthropicなどのAI開発企業が暗号解析に関する重大な研究成果を未公表…"
+        }
+      ],
+      "url": "https://gigazine.net/news/20261130-do-ai-crack-internet-encryption/",
+      "link": {
+        "url": "https://gigazine.net/news/20261130-do-ai-crack-internet-encryption/",
+        "title": "AIがインターネットの安全性を支える暗号技術を突破したとのうわさが研究者の間で広がる、著名な暗号学者らが検証組織を結成",
+        "site": "gigazine.net"
+      }
+    },
+    {
+      "label": "さくらのクラウド、新ネットワーク…",
+      "points": [
+        "Publickey",
+        "www.publickey1.jp"
+      ],
+      "lines": [
+        {
+          "say": "5件目。さくらのクラウド、新ネットワーク基盤、新データベースサービスなど投入。東京リージョン第三ゾーン新設も発表。",
+          "show": "さくらのクラウド、新ネットワーク基盤、新データベースサービスなど投入。東京リージョン第三ゾーン新設も発表"
+        },
+        {
+          "say": "さくらインターネットは11月25日と26日の2日間、大規模イベント SAKURA DEKIRU Conference 2026 を都内で開催し、さくらのクラウドに関して東京リージョ…",
+          "show": "さくらインターネットは11月25日と26日の2日間、大規模イベント「SAKURA DEKIRU Conference 2026」を都内で開催し、さくらのクラウドに関して東京リージョ…"
+        }
+      ],
+      "url": "https://www.publickey1.jp/blog/26/post_310.html",
+      "link": {
+        "url": "https://www.publickey1.jp/blog/26/post_310.html",
+        "title": "さくらのクラウド、新ネットワーク基盤、新データベースサービスなど投入。東京リージョン第三ゾーン新設も発表",
+        "site": "www.publickey1.jp"
+      }
+    },
+    {
+      "label": "さくらインターネットが大規模イベ…",
+      "points": [
+        "Publickey",
+        "www.publickey1.jp"
+      ],
+      "lines": [
+        {
+          "say": "6件目。さくらインターネットが大規模イベント開催。田中社長 日本から世界へ挑戦するためのデジタル基盤を支える。",
+          "show": "さくらインターネットが大規模イベント開催。田中社長「日本から世界へ挑戦するためのデジタル基盤を支える」"
+        },
+        {
+          "say": "さくらインターネットは11月25日と26日の2日間、同社にとって初のパートナーやデベロッパー向け大規模イベント SAKURA DEKIRU Conference 2026 を都内で…",
+          "show": "さくらインターネットは11月25日と26日の2日間、同社にとって初のパートナーやデベロッパー向け大規模イベント「SAKURA DEKIRU Conference 2026」を都内で…"
+        }
+      ],
+      "url": "https://www.publickey1.jp/blog/26/post_311.html",
+      "link": {
+        "url": "https://www.publickey1.jp/blog/26/post_311.html",
+        "title": "さくらインターネットが大規模イベント開催。田中社長「日本から世界へ挑戦するためのデジタル基盤を支える」",
+        "site": "www.publickey1.jp"
+      }
+    }
+  ],
+  "closing": [
+    {
+      "say": "以上、今朝のニュースでした。",
+      "show": "以上、今朝のニュースでした。"
+    }
+  ],
+  "lines_timed": [
+    {
+      "start": 0.0,
+      "end": 6.795,
+      "show": "おはようございます。11月30日の朝のニュースをお届けします。今日は6件の話題です。",
+      "part": "opening"
+    },
+    {
+      "start": 7.545,
+      "end": 10.329,
+      "show": "薩摩川内警察署",
+      "part": "news:0"
+    },
+    {
+      "start": 11.079,
+      "end": 13.052,
+      "show": "広末涼子",
+      "part": "news:1"
+    },
+    {
+      "start": 13.802,
+      "end": 22.751,
+      "show": "学校法人同志社の八田英二理事長が遺族に謝罪 辺野古転覆事故、保護者向け説明会に初出席",
+      "part": "news:2"
+    },
+    {
+      "start": 23.101,
+      "end": 39.635,
+      "show": "沖縄県名護市辺野古沖で船2隻が転覆し、同志社国際高校（京都府京田辺市）2年の武石知華さん＝当時（17）＝ら2人が死亡した事故を巡り、高校を運営する学校法人同志社の八田英二理事長が2…",
+      "part": "news:2"
+    },
+    {
+      "start": 40.385,
+      "end": 51.467,
+      "show": "AIがインターネットの安全性を支える暗号技術を突破したとのうわさが研究者の間で広がる、著名な暗号学者らが検証組織を結成",
+      "part": "news:3"
+    },
+    {
+      "start": 51.817,
+      "end": 68.436,
+      "show": "AIによる数学上の難問の解決が相次ぐ中、コンピューター科学者のスコット・アーロンソン氏が「OpenAIやAnthropicなどのAI開発企業が暗号解析に関する重大な研究成果を未公表…",
+      "part": "news:3"
+    },
+    {
+      "start": 69.186,
+      "end": 78.669,
+      "show": "さくらのクラウド、新ネットワーク基盤、新データベースサービスなど投入。東京リージョン第三ゾーン新設も発表",
+      "part": "news:4"
+    },
+    {
+      "start": 79.019,
+      "end": 94.315,
+      "show": "さくらインターネットは11月25日と26日の2日間、大規模イベント「SAKURA DEKIRU Conference 2026」を都内で開催し、さくらのクラウドに関して東京リージョ…",
+      "part": "news:4"
+    },
+    {
+      "start": 95.065,
+      "end": 103.854,
+      "show": "さくらインターネットが大規模イベント開催。田中社長「日本から世界へ挑戦するためのデジタル基盤を支える」",
+      "part": "news:5"
+    },
+    {
+      "start": 104.204,
+      "end": 118.817,
+      "show": "さくらインターネットは11月25日と26日の2日間、同社にとって初のパートナーやデベロッパー向け大規模イベント「SAKURA DEKIRU Conference 2026」を都内で…",
+      "part": "news:5"
+    },
+    {
+      "start": 119.717,
+      "end": 121.819,
+      "show": "以上、今朝のニュースでした。",
+      "part": "closing"
+    }
+  ],
+  "segments": [
+    {
+      "kind": "opening",
+      "index": -1,
+      "start": 0.0,
+      "end": 7.545
+    },
+    {
+      "kind": "news",
+      "index": 0,
+      "start": 7.545,
+      "end": 11.079
+    },
+    {
+      "kind": "news",
+      "index": 1,
+      "start": 11.079,
+      "end": 13.802
+    },
+    {
+      "kind": "news",
+      "index": 2,
+      "start": 13.802,
+      "end": 40.385
+    },
+    {
+      "kind": "news",
+      "index": 3,
+      "start": 40.385,
+      "end": 69.186
+    },
+    {
+      "kind": "news",
+      "index": 4,
+      "start": 69.186,
+      "end": 95.065
+    },
+    {
+      "kind": "news",
+      "index": 5,
+      "start": 95.065,
+      "end": 119.717
+    },
+    {
+      "kind": "closing",
+      "index": -1,
+      "start": 119.717,
+      "end": 121.819
+    }
+  ],
+  "seconds": 124.8,
+  "made_at": "2026-11-30T02:49:47.407348+00:00"
+}
