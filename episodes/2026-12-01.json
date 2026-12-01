@@ -1,0 +1,275 @@
+{
+  "format": "radio/episode-1",
+  "date": "2026-12-01",
+  "title": "12月01日のネットニュース",
+  "opening": [
+    {
+      "say": "おはようございます。12月1日の朝のニュースをお届けします。今日は6件の話題です。",
+      "show": "おはようございます。12月1日の朝のニュースをお届けします。今日は6件の話題です。"
+    }
+  ],
+  "news": [
+    {
+      "label": "北山亘基",
+      "points": [
+        "Google Trends JP",
+        "trends.google.com"
+      ],
+      "lines": [
+        {
+          "say": "1件目。北山亘基。",
+          "show": "北山亘基"
+        }
+      ],
+      "url": "https://trends.google.com/trending/rss?geo=JP",
+      "link": {
+        "url": "https://trends.google.com/trending/rss?geo=JP",
+        "title": "北山亘基",
+        "site": "trends.google.com"
+      }
+    },
+    {
+      "label": "豆太",
+      "points": [
+        "Google Trends JP",
+        "trends.google.com"
+      ],
+      "lines": [
+        {
+          "say": "2件目。豆太。",
+          "show": "豆太"
+        }
+      ],
+      "url": "https://trends.google.com/trending/rss?geo=JP",
+      "link": {
+        "url": "https://trends.google.com/trending/rss?geo=JP",
+        "title": "豆太",
+        "site": "trends.google.com"
+      }
+    },
+    {
+      "label": "歯はこれで磨け！デンタルフロスと…",
+      "points": [
+        "はてなブックマーク 総合",
+        "dailyportalz.jp"
+      ],
+      "lines": [
+        {
+          "say": "3件目。歯はこれで磨け！デンタルフロスとチェックアップ 知り合いの歯医者さんに聞いた歯のメンテナンス。",
+          "show": "歯はこれで磨け！デンタルフロスとチェックアップ 知り合いの歯医者さんに聞いた歯のメンテナンス"
+        },
+        {
+          "say": "行く先々で うちの会社にはいないタイプだよね と言われるが、本人はそんなこともないと思っている。",
+          "show": "行く先々で「うちの会社にはいないタイプだよね」と言われるが、本人はそんなこともないと思っている。"
+        }
+      ],
+      "url": "https://dailyportalz.jp/kiji/howto_dentalcare_everyday",
+      "link": {
+        "url": "https://dailyportalz.jp/kiji/howto_dentalcare_everyday",
+        "title": "歯はこれで磨け！デンタルフロスとチェックアップ 知り合いの歯医者さんに聞いた歯のメンテナンス",
+        "site": "dailyportalz.jp"
+      }
+    },
+    {
+      "label": "さくらのクラウド、新ネットワーク…",
+      "points": [
+        "Publickey",
+        "www.publickey1.jp"
+      ],
+      "lines": [
+        {
+          "say": "4件目。さくらのクラウド、新ネットワーク基盤、新データベースサービスなど投入。東京リージョン第三ゾーン新設も発表。",
+          "show": "さくらのクラウド、新ネットワーク基盤、新データベースサービスなど投入。東京リージョン第三ゾーン新設も発表"
+        },
+        {
+          "say": "さくらインターネットは11月25日と26日の2日間、大規模イベント SAKURA DEKIRU Conference 2026 を都内で開催し、さくらのクラウドに関して東京リージョ…",
+          "show": "さくらインターネットは11月25日と26日の2日間、大規模イベント「SAKURA DEKIRU Conference 2026」を都内で開催し、さくらのクラウドに関して東京リージョ…"
+        }
+      ],
+      "url": "https://www.publickey1.jp/blog/26/post_310.html",
+      "link": {
+        "url": "https://www.publickey1.jp/blog/26/post_310.html",
+        "title": "さくらのクラウド、新ネットワーク基盤、新データベースサービスなど投入。東京リージョン第三ゾーン新設も発表",
+        "site": "www.publickey1.jp"
+      }
+    },
+    {
+      "label": "さくらインターネットが大規模イベ…",
+      "points": [
+        "Publickey",
+        "www.publickey1.jp"
+      ],
+      "lines": [
+        {
+          "say": "5件目。さくらインターネットが大規模イベント開催。田中社長 日本から世界へ挑戦するためのデジタル基盤を支える。",
+          "show": "さくらインターネットが大規模イベント開催。田中社長「日本から世界へ挑戦するためのデジタル基盤を支える」"
+        },
+        {
+          "say": "さくらインターネットは11月25日と26日の2日間、同社にとって初のパートナーやデベロッパー向け大規模イベント SAKURA DEKIRU Conference 2026 を都内で…",
+          "show": "さくらインターネットは11月25日と26日の2日間、同社にとって初のパートナーやデベロッパー向け大規模イベント「SAKURA DEKIRU Conference 2026」を都内で…"
+        }
+      ],
+      "url": "https://www.publickey1.jp/blog/26/post_311.html",
+      "link": {
+        "url": "https://www.publickey1.jp/blog/26/post_311.html",
+        "title": "さくらインターネットが大規模イベント開催。田中社長「日本から世界へ挑戦するためのデジタル基盤を支える」",
+        "site": "www.publickey1.jp"
+      }
+    },
+    {
+      "label": "酸味のあるいちご味とコク深いバタ…",
+      "points": [
+        "GIGAZINE",
+        "gigazine.net"
+      ],
+      "lines": [
+        {
+          "say": "6件目。酸味のあるいちご味とコク深いバター味をダブルで楽しめる ダブルのサンダーひとくちサイズ いちご&バター 試食レビュー。",
+          "show": "酸味のあるいちご味とコク深いバター味をダブルで楽しめる「ダブルのサンダーひとくちサイズ いちご&バター」試食レビュー"
+        },
+        {
+          "say": "ブラックサンダー の有楽製菓から、 ダブルのサンダーひとくちサイズ いちご&バター が2026年12月1日に新登場しました。",
+          "show": "「ブラックサンダー」の有楽製菓から、「ダブルのサンダーひとくちサイズ いちご&バター」が2026年12月1日に新登場しました。"
+        }
+      ],
+      "url": "https://gigazine.net/news/20261201-black-thunder-strawberry-butter/",
+      "link": {
+        "url": "https://gigazine.net/news/20261201-black-thunder-strawberry-butter/",
+        "title": "酸味のあるいちご味とコク深いバター味をダブルで楽しめる「ダブルのサンダーひとくちサイズ いちご&バター」試食レビュー",
+        "site": "gigazine.net"
+      }
+    }
+  ],
+  "closing": [
+    {
+      "say": "以上、今朝のニュースでした。",
+      "show": "以上、今朝のニュースでした。"
+    }
+  ],
+  "lines_timed": [
+    {
+      "start": 0.0,
+      "end": 6.347,
+      "show": "おはようございます。12月1日の朝のニュースをお届けします。今日は6件の話題です。",
+      "part": "opening"
+    },
+    {
+      "start": 7.097,
+      "end": 9.465,
+      "show": "北山亘基",
+      "part": "news:0"
+    },
+    {
+      "start": 10.215,
+      "end": 11.687,
+      "show": "豆太",
+      "part": "news:1"
+    },
+    {
+      "start": 12.437,
+      "end": 19.551,
+      "show": "歯はこれで磨け！デンタルフロスとチェックアップ 知り合いの歯医者さんに聞いた歯のメンテナンス",
+      "part": "news:2"
+    },
+    {
+      "start": 19.901,
+      "end": 26.941,
+      "show": "行く先々で「うちの会社にはいないタイプだよね」と言われるが、本人はそんなこともないと思っている。",
+      "part": "news:2"
+    },
+    {
+      "start": 27.691,
+      "end": 37.238,
+      "show": "さくらのクラウド、新ネットワーク基盤、新データベースサービスなど投入。東京リージョン第三ゾーン新設も発表",
+      "part": "news:3"
+    },
+    {
+      "start": 37.588,
+      "end": 52.884,
+      "show": "さくらインターネットは11月25日と26日の2日間、大規模イベント「SAKURA DEKIRU Conference 2026」を都内で開催し、さくらのクラウドに関して東京リージョ…",
+      "part": "news:3"
+    },
+    {
+      "start": 53.634,
+      "end": 62.359,
+      "show": "さくらインターネットが大規模イベント開催。田中社長「日本から世界へ挑戦するためのデジタル基盤を支える」",
+      "part": "news:4"
+    },
+    {
+      "start": 62.709,
+      "end": 77.323,
+      "show": "さくらインターネットは11月25日と26日の2日間、同社にとって初のパートナーやデベロッパー向け大規模イベント「SAKURA DEKIRU Conference 2026」を都内で…",
+      "part": "news:4"
+    },
+    {
+      "start": 78.073,
+      "end": 87.822,
+      "show": "酸味のあるいちご味とコク深いバター味をダブルで楽しめる「ダブルのサンダーひとくちサイズ いちご&バター」試食レビュー",
+      "part": "news:5"
+    },
+    {
+      "start": 88.172,
+      "end": 98.199,
+      "show": "「ブラックサンダー」の有楽製菓から、「ダブルのサンダーひとくちサイズ いちご&バター」が2026年12月1日に新登場しました。",
+      "part": "news:5"
+    },
+    {
+      "start": 99.099,
+      "end": 101.2,
+      "show": "以上、今朝のニュースでした。",
+      "part": "closing"
+    }
+  ],
+  "segments": [
+    {
+      "kind": "opening",
+      "index": -1,
+      "start": 0.0,
+      "end": 7.097
+    },
+    {
+      "kind": "news",
+      "index": 0,
+      "start": 7.097,
+      "end": 10.215
+    },
+    {
+      "kind": "news",
+      "index": 1,
+      "start": 10.215,
+      "end": 12.437
+    },
+    {
+      "kind": "news",
+      "index": 2,
+      "start": 12.437,
+      "end": 27.691
+    },
+    {
+      "kind": "news",
+      "index": 3,
+      "start": 27.691,
+      "end": 53.634
+    },
+    {
+      "kind": "news",
+      "index": 4,
+      "start": 53.634,
+      "end": 78.073
+    },
+    {
+      "kind": "news",
+      "index": 5,
+      "start": 78.073,
+      "end": 99.099
+    },
+    {
+      "kind": "closing",
+      "index": -1,
+      "start": 99.099,
+      "end": 101.2
+    }
+  ],
+  "seconds": 104.2,
+  "made_at": "2026-12-01T10:03:31.066674+00:00"
+}
