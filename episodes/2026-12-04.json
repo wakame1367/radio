@@ -1,0 +1,275 @@
+{
+  "format": "radio/episode-1",
+  "date": "2026-12-04",
+  "title": "12月04日のネットニュース",
+  "opening": [
+    {
+      "say": "おはようございます。12月4日の朝のニュースをお届けします。今日は6件の話題です。",
+      "show": "おはようございます。12月4日の朝のニュースをお届けします。今日は6件の話題です。"
+    }
+  ],
+  "news": [
+    {
+      "label": "世界一かっこいい科学用語",
+      "points": [
+        "はてなブックマーク 総合",
+        "anond.hatelabo.jp"
+      ],
+      "lines": [
+        {
+          "say": "1件目。世界一かっこいい科学用語。",
+          "show": "世界一かっこいい科学用語"
+        },
+        {
+          "say": "アスガルド古細菌",
+          "show": "アスガルド古細菌"
+        }
+      ],
+      "url": "https://anond.hatelabo.jp/20261203135223",
+      "link": {
+        "url": "https://anond.hatelabo.jp/20261203135223",
+        "title": "世界一かっこいい科学用語",
+        "site": "anond.hatelabo.jp"
+      }
+    },
+    {
+      "label": "テスラ株価",
+      "points": [
+        "Google Trends JP",
+        "trends.google.com"
+      ],
+      "lines": [
+        {
+          "say": "2件目。テスラ株価。",
+          "show": "テスラ株価"
+        }
+      ],
+      "url": "https://trends.google.com/trending/rss?geo=JP",
+      "link": {
+        "url": "https://trends.google.com/trending/rss?geo=JP",
+        "title": "テスラ株価",
+        "site": "trends.google.com"
+      }
+    },
+    {
+      "label": "浅尾拓也",
+      "points": [
+        "Google Trends JP",
+        "trends.google.com"
+      ],
+      "lines": [
+        {
+          "say": "3件目。浅尾拓也。",
+          "show": "浅尾拓也"
+        }
+      ],
+      "url": "https://trends.google.com/trending/rss?geo=JP",
+      "link": {
+        "url": "https://trends.google.com/trending/rss?geo=JP",
+        "title": "浅尾拓也",
+        "site": "trends.google.com"
+      }
+    },
+    {
+      "label": "はがそうとすると木材の方が先に壊…",
+      "points": [
+        "GIGAZINE",
+        "gigazine.net"
+      ],
+      "lines": [
+        {
+          "say": "4件目。はがそうとすると木材の方が先に壊れるほど強力な木工用接着剤が開発される。",
+          "show": "はがそうとすると木材の方が先に壊れるほど強力な木工用接着剤が開発される"
+        },
+        {
+          "say": "製紙工程で生じる副産物を利用して、木工用接着剤の強度と耐水性を大幅に向上させる方法が開発されました。",
+          "show": "製紙工程で生じる副産物を利用して、木工用接着剤の強度と耐水性を大幅に向上させる方法が開発されました。"
+        }
+      ],
+      "url": "https://gigazine.net/news/20261203-papermaking-byproduct-combined-cellulose/",
+      "link": {
+        "url": "https://gigazine.net/news/20261203-papermaking-byproduct-combined-cellulose/",
+        "title": "はがそうとすると木材の方が先に壊れるほど強力な木工用接着剤が開発される",
+        "site": "gigazine.net"
+      }
+    },
+    {
+      "label": "まだほとんど知られていない海王星…",
+      "points": [
+        "GIGAZINE",
+        "gigazine.net"
+      ],
+      "lines": [
+        {
+          "say": "5件目。まだほとんど知られていない海王星内部の異常な気候や性質とは？。",
+          "show": "まだほとんど知られていない海王星内部の異常な気候や性質とは？"
+        },
+        {
+          "say": "太陽系の惑星のうちもっとも外側にある海王星については、まだ分かっていないことも数多く残っています。",
+          "show": "太陽系の惑星のうちもっとも外側にある海王星については、まだ分かっていないことも数多く残っています。"
+        }
+      ],
+      "url": "https://gigazine.net/news/20261203-wrong-neptune/",
+      "link": {
+        "url": "https://gigazine.net/news/20261203-wrong-neptune/",
+        "title": "まだほとんど知られていない海王星内部の異常な気候や性質とは？",
+        "site": "gigazine.net"
+      }
+    },
+    {
+      "label": "「なんJとかいう死んだ掲示板の文…",
+      "points": [
+        "はてなブックマーク IT",
+        "anond.hatelabo.jp"
+      ],
+      "lines": [
+        {
+          "say": "6件目。なんJとかいう死んだ掲示板の文化だけがインターネットを徘徊している。",
+          "show": "「なんJとかいう死んだ掲示板の文化だけがインターネットを徘徊している"
+        },
+        {
+          "say": "なんJはもう滅びた。",
+          "show": "なんJはもう滅びた。"
+        }
+      ],
+      "url": "https://anond.hatelabo.jp/20261203141652",
+      "link": {
+        "url": "https://anond.hatelabo.jp/20261203141652",
+        "title": "「なんJとかいう死んだ掲示板の文化だけがインターネットを徘徊している",
+        "site": "anond.hatelabo.jp"
+      }
+    }
+  ],
+  "closing": [
+    {
+      "say": "以上、今朝のニュースでした。",
+      "show": "以上、今朝のニュースでした。"
+    }
+  ],
+  "lines_timed": [
+    {
+      "start": 0.0,
+      "end": 6.229,
+      "show": "おはようございます。12月4日の朝のニュースをお届けします。今日は6件の話題です。",
+      "part": "opening"
+    },
+    {
+      "start": 6.979,
+      "end": 10.126,
+      "show": "世界一かっこいい科学用語",
+      "part": "news:0"
+    },
+    {
+      "start": 10.476,
+      "end": 11.895,
+      "show": "アスガルド古細菌",
+      "part": "news:0"
+    },
+    {
+      "start": 12.645,
+      "end": 14.085,
+      "show": "テスラ株価",
+      "part": "news:1"
+    },
+    {
+      "start": 14.835,
+      "end": 16.733,
+      "show": "浅尾拓也",
+      "part": "news:2"
+    },
+    {
+      "start": 17.483,
+      "end": 24.47,
+      "show": "はがそうとすると木材の方が先に壊れるほど強力な木工用接着剤が開発される",
+      "part": "news:3"
+    },
+    {
+      "start": 24.82,
+      "end": 33.951,
+      "show": "製紙工程で生じる副産物を利用して、木工用接着剤の強度と耐水性を大幅に向上させる方法が開発されました。",
+      "part": "news:3"
+    },
+    {
+      "start": 34.701,
+      "end": 40.226,
+      "show": "まだほとんど知られていない海王星内部の異常な気候や性質とは？",
+      "part": "news:4"
+    },
+    {
+      "start": 40.576,
+      "end": 48.139,
+      "show": "太陽系の惑星のうちもっとも外側にある海王星については、まだ分かっていないことも数多く残っています。",
+      "part": "news:4"
+    },
+    {
+      "start": 48.889,
+      "end": 54.467,
+      "show": "「なんJとかいう死んだ掲示板の文化だけがインターネットを徘徊している",
+      "part": "news:5"
+    },
+    {
+      "start": 54.817,
+      "end": 56.385,
+      "show": "なんJはもう滅びた。",
+      "part": "news:5"
+    },
+    {
+      "start": 57.285,
+      "end": 59.387,
+      "show": "以上、今朝のニュースでした。",
+      "part": "closing"
+    }
+  ],
+  "segments": [
+    {
+      "kind": "opening",
+      "index": -1,
+      "start": 0.0,
+      "end": 6.979
+    },
+    {
+      "kind": "news",
+      "index": 0,
+      "start": 6.979,
+      "end": 12.645
+    },
+    {
+      "kind": "news",
+      "index": 1,
+      "start": 12.645,
+      "end": 14.835
+    },
+    {
+      "kind": "news",
+      "index": 2,
+      "start": 14.835,
+      "end": 17.483
+    },
+    {
+      "kind": "news",
+      "index": 3,
+      "start": 17.483,
+      "end": 34.701
+    },
+    {
+      "kind": "news",
+      "index": 4,
+      "start": 34.701,
+      "end": 48.889
+    },
+    {
+      "kind": "news",
+      "index": 5,
+      "start": 48.889,
+      "end": 57.285
+    },
+    {
+      "kind": "closing",
+      "index": -1,
+      "start": 57.285,
+      "end": 59.387
+    }
+  ],
+  "seconds": 62.4,
+  "made_at": "2026-12-03T21:03:52.698158+00:00"
+}
