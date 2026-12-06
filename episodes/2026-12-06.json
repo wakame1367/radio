@@ -1,0 +1,275 @@
+{
+  "format": "radio/episode-1",
+  "date": "2026-12-06",
+  "title": "12月06日のネットニュース",
+  "opening": [
+    {
+      "say": "おはようございます。12月6日の朝のニュースをお届けします。今日は6件の話題です。",
+      "show": "おはようございます。12月6日の朝のニュースをお届けします。今日は6件の話題です。"
+    }
+  ],
+  "news": [
+    {
+      "label": "徳山競艇",
+      "points": [
+        "Google Trends JP",
+        "trends.google.com"
+      ],
+      "lines": [
+        {
+          "say": "1件目。徳山競艇。",
+          "show": "徳山競艇"
+        }
+      ],
+      "url": "https://trends.google.com/trending/rss?geo=JP",
+      "link": {
+        "url": "https://trends.google.com/trending/rss?geo=JP",
+        "title": "徳山競艇",
+        "site": "trends.google.com"
+      }
+    },
+    {
+      "label": "稲田朋美",
+      "points": [
+        "Google Trends JP",
+        "trends.google.com"
+      ],
+      "lines": [
+        {
+          "say": "2件目。稲田朋美。",
+          "show": "稲田朋美"
+        }
+      ],
+      "url": "https://trends.google.com/trending/rss?geo=JP",
+      "link": {
+        "url": "https://trends.google.com/trending/rss?geo=JP",
+        "title": "稲田朋美",
+        "site": "trends.google.com"
+      }
+    },
+    {
+      "label": "自分で作ったものをやめた話",
+      "points": [
+        "Zenn",
+        "zenn.dev"
+      ],
+      "lines": [
+        {
+          "say": "3件目。自分で作ったものをやめた話。",
+          "show": "自分で作ったものをやめた話"
+        },
+        {
+          "say": "おはこんばんにちは！",
+          "show": "おはこんばんにちは！"
+        }
+      ],
+      "url": "https://zenn.dev/genda_jp/articles/35b17f3aa32b76",
+      "link": {
+        "url": "https://zenn.dev/genda_jp/articles/35b17f3aa32b76",
+        "title": "自分で作ったものをやめた話",
+        "site": "zenn.dev"
+      }
+    },
+    {
+      "label": "駄作とわかっていて観た映画に想像…",
+      "points": [
+        "はてなブックマーク 総合",
+        "note.com"
+      ],
+      "lines": [
+        {
+          "say": "4件目。駄作とわかっていて観た映画に想像以上にキレて悲しくなってしまった話 桐山。",
+          "show": "駄作とわかっていて観た映画に想像以上にキレて悲しくなってしまった話｜桐山"
+        },
+        {
+          "say": "最近の私はエンタメにすこぶる恵まれていました。",
+          "show": "最近の私はエンタメにすこぶる恵まれていました。"
+        }
+      ],
+      "url": "https://note.com/kiriyama_lion/n/na358a6ca6c9e",
+      "link": {
+        "url": "https://note.com/kiriyama_lion/n/na358a6ca6c9e",
+        "title": "駄作とわかっていて観た映画に想像以上にキレて悲しくなってしまった話｜桐山",
+        "site": "note.com"
+      }
+    },
+    {
+      "label": "氷河期世代が会社にいないせいで、…",
+      "points": [
+        "はてなブックマーク 総合",
+        "anond.hatelabo.jp"
+      ],
+      "lines": [
+        {
+          "say": "5件目。氷河期世代が会社にいないせいで、ゆとり世代以下も静かに死んでいる。",
+          "show": "氷河期世代が会社にいないせいで、ゆとり世代以下も静かに死んでいる"
+        },
+        {
+          "say": "氷河期世代が育っていないせいで、弊社の人材不足が深刻になっている 読んだ。",
+          "show": "氷河期世代が育っていないせいで、弊社の人材不足が深刻になっている https://anond.hatelabo.jp/20261204200600 読んだ。"
+        }
+      ],
+      "url": "https://anond.hatelabo.jp/20261205204918",
+      "link": {
+        "url": "https://anond.hatelabo.jp/20261205204918",
+        "title": "氷河期世代が会社にいないせいで、ゆとり世代以下も静かに死んでいる",
+        "site": "anond.hatelabo.jp"
+      }
+    },
+    {
+      "label": "リモートワークは出生率を向上させ…",
+      "points": [
+        "GIGAZINE",
+        "gigazine.net"
+      ],
+      "lines": [
+        {
+          "say": "6件目。リモートワークは出生率を向上させるのか？。",
+          "show": "リモートワークは出生率を向上させるのか？"
+        },
+        {
+          "say": "リモートワークになると毎日の通勤から解放され、仕事の合間に家事をしたり子育てしやすい地域に引っ越したりしやすくなるため、 リモートワークは出生率向上に役立つ と考える人もいます。",
+          "show": "リモートワークになると毎日の通勤から解放され、仕事の合間に家事をしたり子育てしやすい地域に引っ越したりしやすくなるため、「リモートワークは出生率向上に役立つ」と考える人もいます。"
+        }
+      ],
+      "url": "https://gigazine.net/news/20261205-remote-work-birth-rates-careers/",
+      "link": {
+        "url": "https://gigazine.net/news/20261205-remote-work-birth-rates-careers/",
+        "title": "リモートワークは出生率を向上させるのか？",
+        "site": "gigazine.net"
+      }
+    }
+  ],
+  "closing": [
+    {
+      "say": "以上、今朝のニュースでした。",
+      "show": "以上、今朝のニュースでした。"
+    }
+  ],
+  "lines_timed": [
+    {
+      "start": 0.0,
+      "end": 6.24,
+      "show": "おはようございます。12月6日の朝のニュースをお届けします。今日は6件の話題です。",
+      "part": "opening"
+    },
+    {
+      "start": 6.99,
+      "end": 9.23,
+      "show": "徳山競艇",
+      "part": "news:0"
+    },
+    {
+      "start": 9.98,
+      "end": 11.793,
+      "show": "稲田朋美",
+      "part": "news:1"
+    },
+    {
+      "start": 12.543,
+      "end": 15.797,
+      "show": "自分で作ったものをやめた話",
+      "part": "news:2"
+    },
+    {
+      "start": 16.147,
+      "end": 17.512,
+      "show": "おはこんばんにちは！",
+      "part": "news:2"
+    },
+    {
+      "start": 18.262,
+      "end": 25.078,
+      "show": "駄作とわかっていて観た映画に想像以上にキレて悲しくなってしまった話｜桐山",
+      "part": "news:3"
+    },
+    {
+      "start": 25.428,
+      "end": 28.863,
+      "show": "最近の私はエンタメにすこぶる恵まれていました。",
+      "part": "news:3"
+    },
+    {
+      "start": 29.613,
+      "end": 35.543,
+      "show": "氷河期世代が会社にいないせいで、ゆとり世代以下も静かに死んでいる",
+      "part": "news:4"
+    },
+    {
+      "start": 35.893,
+      "end": 42.112,
+      "show": "氷河期世代が育っていないせいで、弊社の人材不足が深刻になっている https://anond.hatelabo.jp/20261204200600 読んだ。",
+      "part": "news:4"
+    },
+    {
+      "start": 42.862,
+      "end": 47.182,
+      "show": "リモートワークは出生率を向上させるのか？",
+      "part": "news:5"
+    },
+    {
+      "start": 47.532,
+      "end": 60.929,
+      "show": "リモートワークになると毎日の通勤から解放され、仕事の合間に家事をしたり子育てしやすい地域に引っ越したりしやすくなるため、「リモートワークは出生率向上に役立つ」と考える人もいます。",
+      "part": "news:5"
+    },
+    {
+      "start": 61.829,
+      "end": 63.931,
+      "show": "以上、今朝のニュースでした。",
+      "part": "closing"
+    }
+  ],
+  "segments": [
+    {
+      "kind": "opening",
+      "index": -1,
+      "start": 0.0,
+      "end": 6.99
+    },
+    {
+      "kind": "news",
+      "index": 0,
+      "start": 6.99,
+      "end": 9.98
+    },
+    {
+      "kind": "news",
+      "index": 1,
+      "start": 9.98,
+      "end": 12.543
+    },
+    {
+      "kind": "news",
+      "index": 2,
+      "start": 12.543,
+      "end": 18.262
+    },
+    {
+      "kind": "news",
+      "index": 3,
+      "start": 18.262,
+      "end": 29.613
+    },
+    {
+      "kind": "news",
+      "index": 4,
+      "start": 29.613,
+      "end": 42.862
+    },
+    {
+      "kind": "news",
+      "index": 5,
+      "start": 42.862,
+      "end": 61.829
+    },
+    {
+      "kind": "closing",
+      "index": -1,
+      "start": 61.829,
+      "end": 63.931
+    }
+  ],
+  "seconds": 66.9,
+  "made_at": "2026-12-06T02:30:19.925339+00:00"
+}
