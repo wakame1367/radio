@@ -1,0 +1,275 @@
+{
+  "format": "radio/episode-1",
+  "date": "2026-12-07",
+  "title": "12月07日のネットニュース",
+  "opening": [
+    {
+      "say": "おはようございます。12月7日の朝のニュースをお届けします。今日は6件の話題です。",
+      "show": "おはようございます。12月7日の朝のニュースをお届けします。今日は6件の話題です。"
+    }
+  ],
+  "news": [
+    {
+      "label": "暗号技術を知ろう",
+      "points": [
+        "はてなブックマーク IT",
+        "speakerdeck.com"
+      ],
+      "lines": [
+        {
+          "say": "1件目。暗号技術を知ろう。",
+          "show": "暗号技術を知ろう"
+        },
+        {
+          "say": "Annual Pro sale · Save $30 Have presentations of your own?",
+          "show": "Annual Pro sale · Save $30 Have presentations of your own?"
+        }
+      ],
+      "url": "https://speakerdeck.com/tetsu1008/angou-gijutsu-o-shirou",
+      "link": {
+        "url": "https://speakerdeck.com/tetsu1008/angou-gijutsu-o-shirou",
+        "title": "暗号技術を知ろう",
+        "site": "speakerdeck.com"
+      }
+    },
+    {
+      "label": "巡視船",
+      "points": [
+        "Google Trends JP",
+        "trends.google.com"
+      ],
+      "lines": [
+        {
+          "say": "2件目。巡視船。",
+          "show": "巡視船"
+        }
+      ],
+      "url": "https://trends.google.com/trending/rss?geo=JP",
+      "link": {
+        "url": "https://trends.google.com/trending/rss?geo=JP",
+        "title": "巡視船",
+        "site": "trends.google.com"
+      }
+    },
+    {
+      "label": "楽天会員情報",
+      "points": [
+        "Google Trends JP",
+        "trends.google.com"
+      ],
+      "lines": [
+        {
+          "say": "3件目。楽天会員情報。",
+          "show": "楽天会員情報"
+        }
+      ],
+      "url": "https://trends.google.com/trending/rss?geo=JP",
+      "link": {
+        "url": "https://trends.google.com/trending/rss?geo=JP",
+        "title": "楽天会員情報",
+        "site": "trends.google.com"
+      }
+    },
+    {
+      "label": "日常生活のさまざまな行動で死亡す…",
+      "points": [
+        "GIGAZINE",
+        "gigazine.net"
+      ],
+      "lines": [
+        {
+          "say": "4件目。日常生活のさまざまな行動で死亡するリスクを比較できるウェブサイトが登場。",
+          "show": "日常生活のさまざまな行動で死亡するリスクを比較できるウェブサイトが登場"
+        },
+        {
+          "say": "日常生活を送るうえで死亡のリスクを考えることはあまりない一方で、搭乗中の飛行機が空中で激しく揺れた際には もう助からないぞ といったネットミームが頭をよぎるかもしれません。",
+          "show": "日常生活を送るうえで死亡のリスクを考えることはあまりない一方で、搭乗中の飛行機が空中で激しく揺れた際には「もう助からないぞ」といったネットミームが頭をよぎるかもしれません。"
+        }
+      ],
+      "url": "https://gigazine.net/news/20261207-micromorts/",
+      "link": {
+        "url": "https://gigazine.net/news/20261207-micromorts/",
+        "title": "日常生活のさまざまな行動で死亡するリスクを比較できるウェブサイトが登場",
+        "site": "gigazine.net"
+      }
+    },
+    {
+      "label": "「17年勤めた会社を辞めた」とい…",
+      "points": [
+        "はてなブックマーク 総合",
+        "togetter.com"
+      ],
+      "lines": [
+        {
+          "say": "5件目。17年勤めた会社を辞めた という人の労働環境の悲惨さに注目→同じ境遇の体験談が多数寄せられ、そんな会社がたくさんある現実があらわに。",
+          "show": "「17年勤めた会社を辞めた」という人の労働環境の悲惨さに注目→同じ境遇の体験談が多数寄せられ、そんな会社がたくさんある現実があらわに"
+        },
+        {
+          "say": "くま吉＠サムレス @mCJWk8h0LUALRXd 私事ですが約17年勤めた会社を辞めました。",
+          "show": "くま吉＠サムレス @mCJWk8h0LUALRXd 私事ですが約17年勤めた会社を辞めました。"
+        }
+      ],
+      "url": "https://togetter.com/li/2779522",
+      "link": {
+        "url": "https://togetter.com/li/2779522",
+        "title": "「17年勤めた会社を辞めた」という人の労働環境の悲惨さに注目→同じ境遇の体験談が多数寄せられ、そんな会社がたくさんある現実があらわに",
+        "site": "togetter.com"
+      }
+    },
+    {
+      "label": "「設計書って何を書いたらいいの？…",
+      "points": [
+        "Zenn",
+        "zenn.dev"
+      ],
+      "lines": [
+        {
+          "say": "6件目。設計書って何を書いたらいいの？ と思ったときに読む本で考えたこと。",
+          "show": "「設計書って何を書いたらいいの？」と思ったときに読む本で考えたこと"
+        },
+        {
+          "say": "オンラインではちょくちょく技術同人誌を購入していたのですが 今回初めてオフライン参加をして最近考えていた部分と重なる本を見つけたので目次をみて購入しました。",
+          "show": "オンラインではちょくちょく技術同人誌を購入していたのですが 今回初めてオフライン参加をして最近考えていた部分と重なる本を見つけたので目次をみて購入しました。"
+        }
+      ],
+      "url": "https://zenn.dev/yoshipon_tech/articles/e075532c1e9b71",
+      "link": {
+        "url": "https://zenn.dev/yoshipon_tech/articles/e075532c1e9b71",
+        "title": "「設計書って何を書いたらいいの？」と思ったときに読む本で考えたこと",
+        "site": "zenn.dev"
+      }
+    }
+  ],
+  "closing": [
+    {
+      "say": "以上、今朝のニュースでした。",
+      "show": "以上、今朝のニュースでした。"
+    }
+  ],
+  "lines_timed": [
+    {
+      "start": 0.0,
+      "end": 6.261,
+      "show": "おはようございます。12月7日の朝のニュースをお届けします。今日は6件の話題です。",
+      "part": "opening"
+    },
+    {
+      "start": 7.011,
+      "end": 9.518,
+      "show": "暗号技術を知ろう",
+      "part": "news:0"
+    },
+    {
+      "start": 9.868,
+      "end": 23.372,
+      "show": "Annual Pro sale · Save $30 Have presentations of your own?",
+      "part": "news:0"
+    },
+    {
+      "start": 24.122,
+      "end": 25.807,
+      "show": "巡視船",
+      "part": "news:1"
+    },
+    {
+      "start": 26.557,
+      "end": 29.117,
+      "show": "楽天会員情報",
+      "part": "news:2"
+    },
+    {
+      "start": 29.867,
+      "end": 36.203,
+      "show": "日常生活のさまざまな行動で死亡するリスクを比較できるウェブサイトが登場",
+      "part": "news:3"
+    },
+    {
+      "start": 36.553,
+      "end": 49.609,
+      "show": "日常生活を送るうえで死亡のリスクを考えることはあまりない一方で、搭乗中の飛行機が空中で激しく揺れた際には「もう助からないぞ」といったネットミームが頭をよぎるかもしれません。",
+      "part": "news:3"
+    },
+    {
+      "start": 50.359,
+      "end": 62.381,
+      "show": "「17年勤めた会社を辞めた」という人の労働環境の悲惨さに注目→同じ境遇の体験談が多数寄せられ、そんな会社がたくさんある現実があらわに",
+      "part": "news:4"
+    },
+    {
+      "start": 62.731,
+      "end": 72.757,
+      "show": "くま吉＠サムレス @mCJWk8h0LUALRXd 私事ですが約17年勤めた会社を辞めました。",
+      "part": "news:4"
+    },
+    {
+      "start": 73.507,
+      "end": 79.534,
+      "show": "「設計書って何を書いたらいいの？」と思ったときに読む本で考えたこと",
+      "part": "news:5"
+    },
+    {
+      "start": 79.884,
+      "end": 91.116,
+      "show": "オンラインではちょくちょく技術同人誌を購入していたのですが 今回初めてオフライン参加をして最近考えていた部分と重なる本を見つけたので目次をみて購入しました。",
+      "part": "news:5"
+    },
+    {
+      "start": 92.016,
+      "end": 94.117,
+      "show": "以上、今朝のニュースでした。",
+      "part": "closing"
+    }
+  ],
+  "segments": [
+    {
+      "kind": "opening",
+      "index": -1,
+      "start": 0.0,
+      "end": 7.011
+    },
+    {
+      "kind": "news",
+      "index": 0,
+      "start": 7.011,
+      "end": 24.122
+    },
+    {
+      "kind": "news",
+      "index": 1,
+      "start": 24.122,
+      "end": 26.557
+    },
+    {
+      "kind": "news",
+      "index": 2,
+      "start": 26.557,
+      "end": 29.867
+    },
+    {
+      "kind": "news",
+      "index": 3,
+      "start": 29.867,
+      "end": 50.359
+    },
+    {
+      "kind": "news",
+      "index": 4,
+      "start": 50.359,
+      "end": 73.507
+    },
+    {
+      "kind": "news",
+      "index": 5,
+      "start": 73.507,
+      "end": 92.016
+    },
+    {
+      "kind": "closing",
+      "index": -1,
+      "start": 92.016,
+      "end": 94.117
+    }
+  ],
+  "seconds": 97.1,
+  "made_at": "2026-12-07T02:44:20.788524+00:00"
+}
