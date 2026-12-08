@@ -1,0 +1,275 @@
+{
+  "format": "radio/episode-1",
+  "date": "2026-12-08",
+  "title": "12月08日のネットニュース",
+  "opening": [
+    {
+      "say": "おはようございます。12月8日の朝のニュースをお届けします。今日は6件の話題です。",
+      "show": "おはようございます。12月8日の朝のニュースをお届けします。今日は6件の話題です。"
+    }
+  ],
+  "news": [
+    {
+      "label": "アンソニーベネット",
+      "points": [
+        "Google Trends JP",
+        "trends.google.com"
+      ],
+      "lines": [
+        {
+          "say": "1件目。アンソニーベネット。",
+          "show": "アンソニーベネット"
+        }
+      ],
+      "url": "https://trends.google.com/trending/rss?geo=JP",
+      "link": {
+        "url": "https://trends.google.com/trending/rss?geo=JP",
+        "title": "アンソニーベネット",
+        "site": "trends.google.com"
+      }
+    },
+    {
+      "label": "首脳会談",
+      "points": [
+        "Google Trends JP",
+        "trends.google.com"
+      ],
+      "lines": [
+        {
+          "say": "2件目。首脳会談。",
+          "show": "首脳会談"
+        }
+      ],
+      "url": "https://trends.google.com/trending/rss?geo=JP",
+      "link": {
+        "url": "https://trends.google.com/trending/rss?geo=JP",
+        "title": "首脳会談",
+        "site": "trends.google.com"
+      }
+    },
+    {
+      "label": "ハーネスエンジニアリングの定義を…",
+      "points": [
+        "Zenn",
+        "zenn.dev"
+      ],
+      "lines": [
+        {
+          "say": "3件目。ハーネスエンジニアリングの定義を知っておこう。",
+          "show": "ハーネスエンジニアリングの定義を知っておこう"
+        },
+        {
+          "say": "ナウキャストCTOの隅田です。",
+          "show": "ナウキャストCTOの隅田です。"
+        }
+      ],
+      "url": "https://zenn.dev/finatext/articles/a6d0bed1c06f90",
+      "link": {
+        "url": "https://zenn.dev/finatext/articles/a6d0bed1c06f90",
+        "title": "ハーネスエンジニアリングの定義を知っておこう",
+        "site": "zenn.dev"
+      }
+    },
+    {
+      "label": "超加工食品が多い食生活はわずか2…",
+      "points": [
+        "GIGAZINE",
+        "gigazine.net"
+      ],
+      "lines": [
+        {
+          "say": "4件目。超加工食品が多い食生活はわずか2週間で若者の脳に変化をもたらすとの研究結果。",
+          "show": "超加工食品が多い食生活はわずか2週間で若者の脳に変化をもたらすとの研究結果"
+        },
+        {
+          "say": "スナック菓子や炭酸飲料、カップ麺などのジャンクフードを含む超加工食品は、健康にさまざまな悪影響を及ぼすことが指摘されています。",
+          "show": "スナック菓子や炭酸飲料、カップ麺などのジャンクフードを含む超加工食品は、健康にさまざまな悪影響を及ぼすことが指摘されています。"
+        }
+      ],
+      "url": "https://gigazine.net/news/20261208-ultra-processed-food-change-young-brain/",
+      "link": {
+        "url": "https://gigazine.net/news/20261208-ultra-processed-food-change-young-brain/",
+        "title": "超加工食品が多い食生活はわずか2週間で若者の脳に変化をもたらすとの研究結果",
+        "site": "gigazine.net"
+      }
+    },
+    {
+      "label": "中国が脳インターフェースを埋め込…",
+      "points": [
+        "GIGAZINE",
+        "gigazine.net"
+      ],
+      "lines": [
+        {
+          "say": "5件目。中国が脳インターフェースを埋め込んだマウス2匹を宇宙へ打ち上げる。",
+          "show": "中国が脳インターフェースを埋め込んだマウス2匹を宇宙へ打ち上げる"
+        },
+        {
+          "say": "中国が2026年12月2日に、完全無線式の脳コンピューターインターフェース(BCI)を埋め込んだマウスを宇宙へ打ち上げました。",
+          "show": "中国が2026年12月2日に、完全無線式の脳コンピューターインターフェース(BCI)を埋め込んだマウスを宇宙へ打ち上げました。"
+        }
+      ],
+      "url": "https://gigazine.net/news/20261208-china-launched-mice-with-bci/",
+      "link": {
+        "url": "https://gigazine.net/news/20261208-china-launched-mice-with-bci/",
+        "title": "中国が脳インターフェースを埋め込んだマウス2匹を宇宙へ打ち上げる",
+        "site": "gigazine.net"
+      }
+    },
+    {
+      "label": "長男がパン屋さんでバイトし始めて…",
+      "points": [
+        "はてなブックマーク 総合",
+        "togetter.com"
+      ],
+      "lines": [
+        {
+          "say": "6件目。長男がパン屋さんでバイトし始めて半年くらい、度々売れ残ったパンを持ち帰ってくるけど半端ない量で食べきれない…義父母、義妹家族へも行き渡り、全員が連日パン過多。",
+          "show": "長男がパン屋さんでバイトし始めて半年くらい、度々売れ残ったパンを持ち帰ってくるけど半端ない量で食べきれない…義父母、義妹家族へも行き渡り、全員が連日パン過多"
+        },
+        {
+          "say": "鳥頭アネモス @AnemosuT 長男がパン屋さんでバイトし始めて半年くらい。",
+          "show": "鳥頭アネモス @AnemosuT 長男がパン屋さんでバイトし始めて半年くらい。"
+        }
+      ],
+      "url": "https://togetter.com/li/2780107",
+      "link": {
+        "url": "https://togetter.com/li/2780107",
+        "title": "長男がパン屋さんでバイトし始めて半年くらい、度々売れ残ったパンを持ち帰ってくるけど半端ない量で食べきれない…義父母、義妹家族へも行き渡り、全員が連日パン過多",
+        "site": "togetter.com"
+      }
+    }
+  ],
+  "closing": [
+    {
+      "say": "以上、今朝のニュースでした。",
+      "show": "以上、今朝のニュースでした。"
+    }
+  ],
+  "lines_timed": [
+    {
+      "start": 0.0,
+      "end": 6.24,
+      "show": "おはようございます。12月8日の朝のニュースをお届けします。今日は6件の話題です。",
+      "part": "opening"
+    },
+    {
+      "start": 6.99,
+      "end": 9.273,
+      "show": "アンソニーベネット",
+      "part": "news:0"
+    },
+    {
+      "start": 10.023,
+      "end": 11.889,
+      "show": "首脳会談",
+      "part": "news:1"
+    },
+    {
+      "start": 12.639,
+      "end": 16.565,
+      "show": "ハーネスエンジニアリングの定義を知っておこう",
+      "part": "news:2"
+    },
+    {
+      "start": 16.915,
+      "end": 19.144,
+      "show": "ナウキャストCTOの隅田です。",
+      "part": "news:2"
+    },
+    {
+      "start": 19.894,
+      "end": 27.521,
+      "show": "超加工食品が多い食生活はわずか2週間で若者の脳に変化をもたらすとの研究結果",
+      "part": "news:3"
+    },
+    {
+      "start": 27.871,
+      "end": 37.631,
+      "show": "スナック菓子や炭酸飲料、カップ麺などのジャンクフードを含む超加工食品は、健康にさまざまな悪影響を及ぼすことが指摘されています。",
+      "part": "news:3"
+    },
+    {
+      "start": 38.381,
+      "end": 43.799,
+      "show": "中国が脳インターフェースを埋め込んだマウス2匹を宇宙へ打ち上げる",
+      "part": "news:4"
+    },
+    {
+      "start": 44.149,
+      "end": 54.443,
+      "show": "中国が2026年12月2日に、完全無線式の脳コンピューターインターフェース(BCI)を埋め込んだマウスを宇宙へ打ち上げました。",
+      "part": "news:4"
+    },
+    {
+      "start": 55.193,
+      "end": 68.921,
+      "show": "長男がパン屋さんでバイトし始めて半年くらい、度々売れ残ったパンを持ち帰ってくるけど半端ない量で食べきれない…義父母、義妹家族へも行き渡り、全員が連日パン過多",
+      "part": "news:5"
+    },
+    {
+      "start": 69.271,
+      "end": 76.524,
+      "show": "鳥頭アネモス @AnemosuT 長男がパン屋さんでバイトし始めて半年くらい。",
+      "part": "news:5"
+    },
+    {
+      "start": 77.424,
+      "end": 79.525,
+      "show": "以上、今朝のニュースでした。",
+      "part": "closing"
+    }
+  ],
+  "segments": [
+    {
+      "kind": "opening",
+      "index": -1,
+      "start": 0.0,
+      "end": 6.99
+    },
+    {
+      "kind": "news",
+      "index": 0,
+      "start": 6.99,
+      "end": 10.023
+    },
+    {
+      "kind": "news",
+      "index": 1,
+      "start": 10.023,
+      "end": 12.639
+    },
+    {
+      "kind": "news",
+      "index": 2,
+      "start": 12.639,
+      "end": 19.894
+    },
+    {
+      "kind": "news",
+      "index": 3,
+      "start": 19.894,
+      "end": 38.381
+    },
+    {
+      "kind": "news",
+      "index": 4,
+      "start": 38.381,
+      "end": 55.193
+    },
+    {
+      "kind": "news",
+      "index": 5,
+      "start": 55.193,
+      "end": 77.424
+    },
+    {
+      "kind": "closing",
+      "index": -1,
+      "start": 77.424,
+      "end": 79.525
+    }
+  ],
+  "seconds": 82.5,
+  "made_at": "2026-12-08T07:12:08.587637+00:00"
+}
