@@ -1,0 +1,275 @@
+{
+  "format": "radio/episode-1",
+  "date": "2026-12-09",
+  "title": "12月09日のネットニュース",
+  "opening": [
+    {
+      "say": "おはようございます。12月9日の朝のニュースをお届けします。今日は6件の話題です。",
+      "show": "おはようございます。12月9日の朝のニュースをお届けします。今日は6件の話題です。"
+    }
+  ],
+  "news": [
+    {
+      "label": "魚豊",
+      "points": [
+        "Google Trends JP",
+        "trends.google.com"
+      ],
+      "lines": [
+        {
+          "say": "1件目。魚豊。",
+          "show": "魚豊"
+        }
+      ],
+      "url": "https://trends.google.com/trending/rss?geo=JP",
+      "link": {
+        "url": "https://trends.google.com/trending/rss?geo=JP",
+        "title": "魚豊",
+        "site": "trends.google.com"
+      }
+    },
+    {
+      "label": "国会",
+      "points": [
+        "Google Trends JP",
+        "trends.google.com"
+      ],
+      "lines": [
+        {
+          "say": "2件目。国会。",
+          "show": "国会"
+        }
+      ],
+      "url": "https://trends.google.com/trending/rss?geo=JP",
+      "link": {
+        "url": "https://trends.google.com/trending/rss?geo=JP",
+        "title": "国会",
+        "site": "trends.google.com"
+      }
+    },
+    {
+      "label": "最近の自分の開発スタイルについて",
+      "points": [
+        "Zenn",
+        "zenn.dev"
+      ],
+      "lines": [
+        {
+          "say": "3件目。最近の自分の開発スタイルについて。",
+          "show": "最近の自分の開発スタイルについて"
+        },
+        {
+          "say": "Applibot Advent Calendar 2026 の8日目の記事です。",
+          "show": "Applibot Advent Calendar 2026 の8日目の記事です。"
+        }
+      ],
+      "url": "https://zenn.dev/nkpoid/articles/72a65bd95b6356",
+      "link": {
+        "url": "https://zenn.dev/nkpoid/articles/72a65bd95b6356",
+        "title": "最近の自分の開発スタイルについて",
+        "site": "zenn.dev"
+      }
+    },
+    {
+      "label": "いつもの会話のどこに暴力は宿るの…",
+      "points": [
+        "Zenn",
+        "zenn.dev"
+      ],
+      "lines": [
+        {
+          "say": "4件目。いつもの会話のどこに暴力は宿るのか？。",
+          "show": "いつもの会話のどこに暴力は宿るのか？"
+        },
+        {
+          "say": "この記事はナレッジワーク Advent Calendar 2026 の6日目の記事です。",
+          "show": "この記事はナレッジワーク Advent Calendar 2026 の6日目の記事です。"
+        }
+      ],
+      "url": "https://zenn.dev/knowledgework/articles/d09f6f6bf508d6",
+      "link": {
+        "url": "https://zenn.dev/knowledgework/articles/d09f6f6bf508d6",
+        "title": "いつもの会話のどこに暴力は宿るのか？",
+        "site": "zenn.dev"
+      }
+    },
+    {
+      "label": "「無料にしても新規客が来ない」と…",
+      "points": [
+        "はてなブックマーク 総合",
+        "togetter.com"
+      ],
+      "lines": [
+        {
+          "say": "5件目。無料にしても新規客が来ない という演劇の集客難に、何度も集客に失敗してきたマジシャンが回答したら、有料レベルのマーケティング講座になっていた。",
+          "show": "「無料にしても新規客が来ない」という演劇の集客難に、何度も集客に失敗してきたマジシャンが回答したら、有料レベルのマーケティング講座になっていた"
+        },
+        {
+          "say": "アッキー (自称天才マジシャン)🎩 @magicianakkey 興行をやっていて思うのは、主催者が思っているほど、人は簡単には動いてくれないということ。",
+          "show": "アッキー (自称天才マジシャン)🎩 @magicianakkey 興行をやっていて思うのは、主催者が思っているほど、人は簡単には動いてくれないということ。"
+        }
+      ],
+      "url": "https://togetter.com/li/2780519",
+      "link": {
+        "url": "https://togetter.com/li/2780519",
+        "title": "「無料にしても新規客が来ない」という演劇の集客難に、何度も集客に失敗してきたマジシャンが回答したら、有料レベルのマーケティング講座になっていた",
+        "site": "togetter.com"
+      }
+    },
+    {
+      "label": "日本は英語が通じない国というのが…",
+      "points": [
+        "はてなブックマーク 総合",
+        "togetter.com"
+      ],
+      "lines": [
+        {
+          "say": "6件目。日本は英語が通じない国というのが常識？→なんと欧米のガイドブックには 日本はほとんどの人が9年間英語を学んでいるため英語は普通に通じる と書かれているらしい。",
+          "show": "日本は英語が通じない国というのが常識？→なんと欧米のガイドブックには「日本はほとんどの人が9年間英語を学んでいるため英語は普通に通じる」と書かれているらしい"
+        },
+        {
+          "say": "日本は英語が通じない国というのが常識？",
+          "show": "日本は英語が通じない国というのが常識？"
+        }
+      ],
+      "url": "https://togetter.com/li/2780279",
+      "link": {
+        "url": "https://togetter.com/li/2780279",
+        "title": "日本は英語が通じない国というのが常識？→なんと欧米のガイドブックには「日本はほとんどの人が9年間英語を学んでいるため英語は普通に通じる」と書かれているらしい",
+        "site": "togetter.com"
+      }
+    }
+  ],
+  "closing": [
+    {
+      "say": "以上、今朝のニュースでした。",
+      "show": "以上、今朝のニュースでした。"
+    }
+  ],
+  "lines_timed": [
+    {
+      "start": 0.0,
+      "end": 6.347,
+      "show": "おはようございます。12月9日の朝のニュースをお届けします。今日は6件の話題です。",
+      "part": "opening"
+    },
+    {
+      "start": 7.097,
+      "end": 9.123,
+      "show": "魚豊",
+      "part": "news:0"
+    },
+    {
+      "start": 9.873,
+      "end": 11.431,
+      "show": "国会",
+      "part": "news:1"
+    },
+    {
+      "start": 12.181,
+      "end": 15.861,
+      "show": "最近の自分の開発スタイルについて",
+      "part": "news:2"
+    },
+    {
+      "start": 16.211,
+      "end": 23.965,
+      "show": "Applibot Advent Calendar 2026 の8日目の記事です。",
+      "part": "news:2"
+    },
+    {
+      "start": 24.715,
+      "end": 28.598,
+      "show": "いつもの会話のどこに暴力は宿るのか？",
+      "part": "news:3"
+    },
+    {
+      "start": 28.948,
+      "end": 36.308,
+      "show": "この記事はナレッジワーク Advent Calendar 2026 の6日目の記事です。",
+      "part": "news:3"
+    },
+    {
+      "start": 37.058,
+      "end": 49.015,
+      "show": "「無料にしても新規客が来ない」という演劇の集客難に、何度も集客に失敗してきたマジシャンが回答したら、有料レベルのマーケティング講座になっていた",
+      "part": "news:4"
+    },
+    {
+      "start": 49.365,
+      "end": 62.389,
+      "show": "アッキー (自称天才マジシャン)🎩 @magicianakkey 興行をやっていて思うのは、主催者が思っているほど、人は簡単には動いてくれないということ。",
+      "part": "news:4"
+    },
+    {
+      "start": 63.139,
+      "end": 76.419,
+      "show": "日本は英語が通じない国というのが常識？→なんと欧米のガイドブックには「日本はほとんどの人が9年間英語を学んでいるため英語は普通に通じる」と書かれているらしい",
+      "part": "news:5"
+    },
+    {
+      "start": 76.769,
+      "end": 80.087,
+      "show": "日本は英語が通じない国というのが常識？",
+      "part": "news:5"
+    },
+    {
+      "start": 80.987,
+      "end": 83.088,
+      "show": "以上、今朝のニュースでした。",
+      "part": "closing"
+    }
+  ],
+  "segments": [
+    {
+      "kind": "opening",
+      "index": -1,
+      "start": 0.0,
+      "end": 7.097
+    },
+    {
+      "kind": "news",
+      "index": 0,
+      "start": 7.097,
+      "end": 9.873
+    },
+    {
+      "kind": "news",
+      "index": 1,
+      "start": 9.873,
+      "end": 12.181
+    },
+    {
+      "kind": "news",
+      "index": 2,
+      "start": 12.181,
+      "end": 24.715
+    },
+    {
+      "kind": "news",
+      "index": 3,
+      "start": 24.715,
+      "end": 37.058
+    },
+    {
+      "kind": "news",
+      "index": 4,
+      "start": 37.058,
+      "end": 63.139
+    },
+    {
+      "kind": "news",
+      "index": 5,
+      "start": 63.139,
+      "end": 80.987
+    },
+    {
+      "kind": "closing",
+      "index": -1,
+      "start": 80.987,
+      "end": 83.088
+    }
+  ],
+  "seconds": 86.1,
+  "made_at": "2026-12-09T05:58:33.261362+00:00"
+}
