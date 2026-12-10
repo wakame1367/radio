@@ -1,0 +1,275 @@
+{
+  "format": "radio/episode-1",
+  "date": "2026-12-10",
+  "title": "12月10日のネットニュース",
+  "opening": [
+    {
+      "say": "おはようございます。12月10日の朝のニュースをお届けします。今日は6件の話題です。",
+      "show": "おはようございます。12月10日の朝のニュースをお届けします。今日は6件の話題です。"
+    }
+  ],
+  "news": [
+    {
+      "label": "アドマイヤテラ",
+      "points": [
+        "Google Trends JP",
+        "trends.google.com"
+      ],
+      "lines": [
+        {
+          "say": "1件目。アドマイヤテラ。",
+          "show": "アドマイヤテラ"
+        }
+      ],
+      "url": "https://trends.google.com/trending/rss?geo=JP",
+      "link": {
+        "url": "https://trends.google.com/trending/rss?geo=JP",
+        "title": "アドマイヤテラ",
+        "site": "trends.google.com"
+      }
+    },
+    {
+      "label": "テレンス・デイビス",
+      "points": [
+        "Google Trends JP",
+        "trends.google.com"
+      ],
+      "lines": [
+        {
+          "say": "2件目。テレンス・デイビス。",
+          "show": "テレンス・デイビス"
+        }
+      ],
+      "url": "https://trends.google.com/trending/rss?geo=JP",
+      "link": {
+        "url": "https://trends.google.com/trending/rss?geo=JP",
+        "title": "テレンス・デイビス",
+        "site": "trends.google.com"
+      }
+    },
+    {
+      "label": "データセンター急増に伴う大気汚染…",
+      "points": [
+        "GIGAZINE",
+        "gigazine.net"
+      ],
+      "lines": [
+        {
+          "say": "3件目。データセンター急増に伴う大気汚染で人々の寿命が縮まっているという研究結果。",
+          "show": "データセンター急増に伴う大気汚染で人々の寿命が縮まっているという研究結果"
+        },
+        {
+          "say": "AI需要の高まりに伴うデータセンターの急増が環境に与える影響について、マサチューセッツ工科大学(MIT)が研究結果を示しています。",
+          "show": "AI需要の高まりに伴うデータセンターの急増が環境に与える影響について、マサチューセッツ工科大学(MIT)が研究結果を示しています。"
+        }
+      ],
+      "url": "https://gigazine.net/news/20261210-data-centers-pollution/",
+      "link": {
+        "url": "https://gigazine.net/news/20261210-data-centers-pollution/",
+        "title": "データセンター急増に伴う大気汚染で人々の寿命が縮まっているという研究結果",
+        "site": "gigazine.net"
+      }
+    },
+    {
+      "label": "なぜ睡眠不足だと記憶力が悪くなる…",
+      "points": [
+        "GIGAZINE",
+        "gigazine.net"
+      ],
+      "lines": [
+        {
+          "say": "4件目。なぜ睡眠不足だと記憶力が悪くなるのか？。",
+          "show": "なぜ睡眠不足だと記憶力が悪くなるのか？"
+        },
+        {
+          "say": "寝不足で頭がぼーっとしている時、部屋に入った途端に何をやろうとしていたのか忘れてしまったり、読んだ内容が頭に入ってこなくて同じメールを何度も読み返したりした経験がある人もいるはず。",
+          "show": "寝不足で頭がぼーっとしている時、部屋に入った途端に何をやろうとしていたのか忘れてしまったり、読んだ内容が頭に入ってこなくて同じメールを何度も読み返したりした経験がある人もいるはず。"
+        }
+      ],
+      "url": "https://gigazine.net/news/20261210-not-enough-sleep-affecting-memory/",
+      "link": {
+        "url": "https://gigazine.net/news/20261210-not-enough-sleep-affecting-memory/",
+        "title": "なぜ睡眠不足だと記憶力が悪くなるのか？",
+        "site": "gigazine.net"
+      }
+    },
+    {
+      "label": "電話番号って、調べると面倒くさい",
+      "points": [
+        "Zenn",
+        "zenn.dev"
+      ],
+      "lines": [
+        {
+          "say": "5件目。電話番号って、調べると面倒くさい。",
+          "show": "電話番号って、調べると面倒くさい"
+        },
+        {
+          "say": "Dress CodeのProduct & Technologyのらいおん (@liondresscode) です 寒さって何かこう身が引き締まると同時に寂しさも運んできますよね、嫌…",
+          "show": "Dress CodeのProduct & Technologyのらいおん (@liondresscode) です 寒さって何かこう身が引き締まると同時に寂しさも運んできますよね、嫌…"
+        }
+      ],
+      "url": "https://zenn.dev/dress_code/articles/phone-number-validation",
+      "link": {
+        "url": "https://zenn.dev/dress_code/articles/phone-number-validation",
+        "title": "電話番号って、調べると面倒くさい",
+        "site": "zenn.dev"
+      }
+    },
+    {
+      "label": "酒業界ではこの先、生き残るのがワ…",
+      "points": [
+        "はてなブックマーク 総合",
+        "togetter.com"
+      ],
+      "lines": [
+        {
+          "say": "6件目。酒業界ではこの先、生き残るのがワインか？日本酒か？みたいなフェーズはとうに過ぎていて 次の世代に何でもいいからお酒を飲んでもらうにはどうしたらいいか？。",
+          "show": "酒業界ではこの先、生き残るのがワインか？日本酒か？みたいなフェーズはとうに過ぎていて「次の世代に何でもいいからお酒を飲んでもらうにはどうしたらいいか？」"
+        },
+        {
+          "say": "べれった🍀👾（ソムリエ） @beretta8989 ワインがこの先生き残る 日本酒がこの先生き残る みたいなフェーズはとうに過ぎてて 次の世代に何でもいいからお酒を飲んでもらうに…",
+          "show": "べれった🍀👾（ソムリエ） @beretta8989 ワインがこの先生き残る 日本酒がこの先生き残る みたいなフェーズはとうに過ぎてて 「次の世代に何でもいいからお酒を飲んでもらうに…"
+        }
+      ],
+      "url": "https://togetter.com/li/2781084",
+      "link": {
+        "url": "https://togetter.com/li/2781084",
+        "title": "酒業界ではこの先、生き残るのがワインか？日本酒か？みたいなフェーズはとうに過ぎていて「次の世代に何でもいいからお酒を飲んでもらうにはどうしたらいいか？」",
+        "site": "togetter.com"
+      }
+    }
+  ],
+  "closing": [
+    {
+      "say": "以上、今朝のニュースでした。",
+      "show": "以上、今朝のニュースでした。"
+    }
+  ],
+  "lines_timed": [
+    {
+      "start": 0.0,
+      "end": 6.219,
+      "show": "おはようございます。12月10日の朝のニュースをお届けします。今日は6件の話題です。",
+      "part": "opening"
+    },
+    {
+      "start": 6.969,
+      "end": 8.942,
+      "show": "アドマイヤテラ",
+      "part": "news:0"
+    },
+    {
+      "start": 9.692,
+      "end": 12.231,
+      "show": "テレンス・デイビス",
+      "part": "news:1"
+    },
+    {
+      "start": 12.981,
+      "end": 19.925,
+      "show": "データセンター急増に伴う大気汚染で人々の寿命が縮まっているという研究結果",
+      "part": "news:2"
+    },
+    {
+      "start": 20.275,
+      "end": 31.293,
+      "show": "AI需要の高まりに伴うデータセンターの急増が環境に与える影響について、マサチューセッツ工科大学(MIT)が研究結果を示しています。",
+      "part": "news:2"
+    },
+    {
+      "start": 32.043,
+      "end": 36.278,
+      "show": "なぜ睡眠不足だと記憶力が悪くなるのか？",
+      "part": "news:3"
+    },
+    {
+      "start": 36.628,
+      "end": 49.663,
+      "show": "寝不足で頭がぼーっとしている時、部屋に入った途端に何をやろうとしていたのか忘れてしまったり、読んだ内容が頭に入ってこなくて同じメールを何度も読み返したりした経験がある人もいるはず。",
+      "part": "news:3"
+    },
+    {
+      "start": 50.413,
+      "end": 54.317,
+      "show": "電話番号って、調べると面倒くさい",
+      "part": "news:4"
+    },
+    {
+      "start": 54.667,
+      "end": 70.123,
+      "show": "Dress CodeのProduct & Technologyのらいおん (@liondresscode) です 寒さって何かこう身が引き締まると同時に寂しさも運んできますよね、嫌…",
+      "part": "news:4"
+    },
+    {
+      "start": 70.873,
+      "end": 83.385,
+      "show": "酒業界ではこの先、生き残るのがワインか？日本酒か？みたいなフェーズはとうに過ぎていて「次の世代に何でもいいからお酒を飲んでもらうにはどうしたらいいか？」",
+      "part": "news:5"
+    },
+    {
+      "start": 83.735,
+      "end": 99.041,
+      "show": "べれった🍀👾（ソムリエ） @beretta8989 ワインがこの先生き残る 日本酒がこの先生き残る みたいなフェーズはとうに過ぎてて 「次の世代に何でもいいからお酒を飲んでもらうに…",
+      "part": "news:5"
+    },
+    {
+      "start": 99.941,
+      "end": 102.043,
+      "show": "以上、今朝のニュースでした。",
+      "part": "closing"
+    }
+  ],
+  "segments": [
+    {
+      "kind": "opening",
+      "index": -1,
+      "start": 0.0,
+      "end": 6.969
+    },
+    {
+      "kind": "news",
+      "index": 0,
+      "start": 6.969,
+      "end": 9.692
+    },
+    {
+      "kind": "news",
+      "index": 1,
+      "start": 9.692,
+      "end": 12.981
+    },
+    {
+      "kind": "news",
+      "index": 2,
+      "start": 12.981,
+      "end": 32.043
+    },
+    {
+      "kind": "news",
+      "index": 3,
+      "start": 32.043,
+      "end": 50.413
+    },
+    {
+      "kind": "news",
+      "index": 4,
+      "start": 50.413,
+      "end": 70.873
+    },
+    {
+      "kind": "news",
+      "index": 5,
+      "start": 70.873,
+      "end": 99.941
+    },
+    {
+      "kind": "closing",
+      "index": -1,
+      "start": 99.941,
+      "end": 102.043
+    }
+  ],
+  "seconds": 105.0,
+  "made_at": "2026-12-10T09:51:33.581448+00:00"
+}
