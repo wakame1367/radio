@@ -1,0 +1,275 @@
+{
+  "format": "radio/episode-1",
+  "date": "2026-12-13",
+  "title": "12月13日のネットニュース",
+  "opening": [
+    {
+      "say": "おはようございます。12月13日の朝のニュースをお届けします。今日は6件の話題です。",
+      "show": "おはようございます。12月13日の朝のニュースをお届けします。今日は6件の話題です。"
+    }
+  ],
+  "news": [
+    {
+      "label": "電気工事士に逃げたエンジニアの末…",
+      "points": [
+        "はてなブックマーク IT",
+        "anond.hatelabo.jp"
+      ],
+      "lines": [
+        {
+          "say": "1件目。電気工事士に逃げたエンジニアの末路。",
+          "show": "電気工事士に逃げたエンジニアの末路"
+        },
+        {
+          "say": "Web系エンジニアを9年やってた。",
+          "show": "Web系エンジニアを9年やってた。"
+        }
+      ],
+      "url": "https://anond.hatelabo.jp/20261212230235",
+      "link": {
+        "url": "https://anond.hatelabo.jp/20261212230235",
+        "title": "電気工事士に逃げたエンジニアの末路",
+        "site": "anond.hatelabo.jp"
+      }
+    },
+    {
+      "label": "オリコンランキング",
+      "points": [
+        "Google Trends JP",
+        "trends.google.com"
+      ],
+      "lines": [
+        {
+          "say": "2件目。オリコンランキング。",
+          "show": "オリコンランキング"
+        }
+      ],
+      "url": "https://trends.google.com/trending/rss?geo=JP",
+      "link": {
+        "url": "https://trends.google.com/trending/rss?geo=JP",
+        "title": "オリコンランキング",
+        "site": "trends.google.com"
+      }
+    },
+    {
+      "label": "岩井勇気",
+      "points": [
+        "Google Trends JP",
+        "trends.google.com"
+      ],
+      "lines": [
+        {
+          "say": "3件目。岩井勇気。",
+          "show": "岩井勇気"
+        }
+      ],
+      "url": "https://trends.google.com/trending/rss?geo=JP",
+      "link": {
+        "url": "https://trends.google.com/trending/rss?geo=JP",
+        "title": "岩井勇気",
+        "site": "trends.google.com"
+      }
+    },
+    {
+      "label": "パートナーの体臭を好む人は性的な…",
+      "points": [
+        "GIGAZINE",
+        "gigazine.net"
+      ],
+      "lines": [
+        {
+          "say": "4件目。パートナーの体臭を好む人は性的な満足度も高い。",
+          "show": "パートナーの体臭を好む人は性的な満足度も高い"
+        },
+        {
+          "say": "恋愛関係にあるパートナーのうち相手の体臭を好む人は、匂いで性的興奮を覚えて性的な満足度も高くなる傾向にあることが分かりました。",
+          "show": "恋愛関係にあるパートナーのうち相手の体臭を好む人は、匂いで性的興奮を覚えて性的な満足度も高くなる傾向にあることが分かりました。"
+        }
+      ],
+      "url": "https://gigazine.net/news/20261213-body-odor-sexual-intimacy/",
+      "link": {
+        "url": "https://gigazine.net/news/20261213-body-odor-sexual-intimacy/",
+        "title": "パートナーの体臭を好む人は性的な満足度も高い",
+        "site": "gigazine.net"
+      }
+    },
+    {
+      "label": "読んでた漫画のアニメも見る理由っ…",
+      "points": [
+        "はてなブックマーク 総合",
+        "anond.hatelabo.jp"
+      ],
+      "lines": [
+        {
+          "say": "5件目。読んでた漫画のアニメも見る理由って何？。",
+          "show": "読んでた漫画のアニメも見る理由って何？"
+        },
+        {
+          "say": "テンポとか声とか話し方とかが思ったのと（自分の場合大抵マイナス方向に）違うストレスを超えるほどの良さを感じる事があんまないから、元々読んでた漫画がアニメ化しても基本見なくなったんけ…",
+          "show": "テンポとか声とか話し方とかが思ったのと（自分の場合大抵マイナス方向に）違うストレスを超えるほどの良さを感じる事があんまないから、元々読んでた漫画がアニメ化しても基本見なくなったんけ…"
+        }
+      ],
+      "url": "https://anond.hatelabo.jp/20261213071558",
+      "link": {
+        "url": "https://anond.hatelabo.jp/20261213071558",
+        "title": "読んでた漫画のアニメも見る理由って何？",
+        "site": "anond.hatelabo.jp"
+      }
+    },
+    {
+      "label": "大御所声優、置鮎龍太郎に起きてい…",
+      "points": [
+        "はてなブックマーク 総合",
+        "anond.hatelabo.jp"
+      ],
+      "lines": [
+        {
+          "say": "6件目。大御所声優、置鮎龍太郎に起きていること。",
+          "show": "大御所声優、置鮎龍太郎に起きていること"
+        },
+        {
+          "say": "聖高市帝が日本の経済や外交を無茶苦茶にして国民の生活を悪くする ↓ この国は一体どうなってしまうのか？",
+          "show": "聖高市帝が日本の経済や外交を無茶苦茶にして国民の生活を悪くする ↓ 「この国は一体どうなってしまうのか？"
+        }
+      ],
+      "url": "https://anond.hatelabo.jp/20261212235706",
+      "link": {
+        "url": "https://anond.hatelabo.jp/20261212235706",
+        "title": "大御所声優、置鮎龍太郎に起きていること",
+        "site": "anond.hatelabo.jp"
+      }
+    }
+  ],
+  "closing": [
+    {
+      "say": "以上、今朝のニュースでした。",
+      "show": "以上、今朝のニュースでした。"
+    }
+  ],
+  "lines_timed": [
+    {
+      "start": 0.0,
+      "end": 6.592,
+      "show": "おはようございます。12月13日の朝のニュースをお届けします。今日は6件の話題です。",
+      "part": "opening"
+    },
+    {
+      "start": 7.342,
+      "end": 10.99,
+      "show": "電気工事士に逃げたエンジニアの末路",
+      "part": "news:0"
+    },
+    {
+      "start": 11.34,
+      "end": 13.687,
+      "show": "Web系エンジニアを9年やってた。",
+      "part": "news:0"
+    },
+    {
+      "start": 14.437,
+      "end": 16.517,
+      "show": "オリコンランキング",
+      "part": "news:1"
+    },
+    {
+      "start": 17.267,
+      "end": 19.251,
+      "show": "岩井勇気",
+      "part": "news:2"
+    },
+    {
+      "start": 20.001,
+      "end": 24.833,
+      "show": "パートナーの体臭を好む人は性的な満足度も高い",
+      "part": "news:3"
+    },
+    {
+      "start": 25.183,
+      "end": 35.177,
+      "show": "恋愛関係にあるパートナーのうち相手の体臭を好む人は、匂いで性的興奮を覚えて性的な満足度も高くなる傾向にあることが分かりました。",
+      "part": "news:3"
+    },
+    {
+      "start": 35.927,
+      "end": 39.671,
+      "show": "読んでた漫画のアニメも見る理由って何？",
+      "part": "news:4"
+    },
+    {
+      "start": 40.021,
+      "end": 53.365,
+      "show": "テンポとか声とか話し方とかが思ったのと（自分の場合大抵マイナス方向に）違うストレスを超えるほどの良さを感じる事があんまないから、元々読んでた漫画がアニメ化しても基本見なくなったんけ…",
+      "part": "news:4"
+    },
+    {
+      "start": 54.115,
+      "end": 58.531,
+      "show": "大御所声優、置鮎龍太郎に起きていること",
+      "part": "news:5"
+    },
+    {
+      "start": 58.881,
+      "end": 67.319,
+      "show": "聖高市帝が日本の経済や外交を無茶苦茶にして国民の生活を悪くする ↓ 「この国は一体どうなってしまうのか？",
+      "part": "news:5"
+    },
+    {
+      "start": 68.219,
+      "end": 70.32,
+      "show": "以上、今朝のニュースでした。",
+      "part": "closing"
+    }
+  ],
+  "segments": [
+    {
+      "kind": "opening",
+      "index": -1,
+      "start": 0.0,
+      "end": 7.342
+    },
+    {
+      "kind": "news",
+      "index": 0,
+      "start": 7.342,
+      "end": 14.437
+    },
+    {
+      "kind": "news",
+      "index": 1,
+      "start": 14.437,
+      "end": 17.267
+    },
+    {
+      "kind": "news",
+      "index": 2,
+      "start": 17.267,
+      "end": 20.001
+    },
+    {
+      "kind": "news",
+      "index": 3,
+      "start": 20.001,
+      "end": 35.927
+    },
+    {
+      "kind": "news",
+      "index": 4,
+      "start": 35.927,
+      "end": 54.115
+    },
+    {
+      "kind": "news",
+      "index": 5,
+      "start": 54.115,
+      "end": 68.219
+    },
+    {
+      "kind": "closing",
+      "index": -1,
+      "start": 68.219,
+      "end": 70.32
+    }
+  ],
+  "seconds": 73.3,
+  "made_at": "2026-12-13T09:13:01.180995+00:00"
+}
