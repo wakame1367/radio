@@ -1,0 +1,275 @@
+{
+  "format": "radio/episode-1",
+  "date": "2026-12-16",
+  "title": "12月16日のネットニュース",
+  "opening": [
+    {
+      "say": "おはようございます。12月16日の朝のニュースをお届けします。今日は6件の話題です。",
+      "show": "おはようございます。12月16日の朝のニュースをお届けします。今日は6件の話題です。"
+    }
+  ],
+  "news": [
+    {
+      "label": "砂川リチャード",
+      "points": [
+        "Google Trends JP",
+        "trends.google.com"
+      ],
+      "lines": [
+        {
+          "say": "1件目。砂川リチャード。",
+          "show": "砂川リチャード"
+        }
+      ],
+      "url": "https://trends.google.com/trending/rss?geo=JP",
+      "link": {
+        "url": "https://trends.google.com/trending/rss?geo=JP",
+        "title": "砂川リチャード",
+        "site": "trends.google.com"
+      }
+    },
+    {
+      "label": "島田裕巳",
+      "points": [
+        "Google Trends JP",
+        "trends.google.com"
+      ],
+      "lines": [
+        {
+          "say": "2件目。島田裕巳。",
+          "show": "島田裕巳"
+        }
+      ],
+      "url": "https://trends.google.com/trending/rss?geo=JP",
+      "link": {
+        "url": "https://trends.google.com/trending/rss?geo=JP",
+        "title": "島田裕巳",
+        "site": "trends.google.com"
+      }
+    },
+    {
+      "label": "イギリスのバーナム首相がエネルギ…",
+      "points": [
+        "GIGAZINE",
+        "gigazine.net"
+      ],
+      "lines": [
+        {
+          "say": "3件目。イギリスのバーナム首相がエネルギーインフラに対して行われたサイバー攻撃をロシアによるものだと発表。",
+          "show": "イギリスのバーナム首相がエネルギーインフラに対して行われたサイバー攻撃をロシアによるものだと発表"
+        },
+        {
+          "say": "イギリスがポーランドと共同で、2026年夏に発生したエネルギーインフラへの攻撃はロシア連邦保安庁(FSB)の部隊による敵対的サイバー攻撃だったことがほぼ確実であると発表しました。",
+          "show": "イギリスがポーランドと共同で、2026年夏に発生したエネルギーインフラへの攻撃はロシア連邦保安庁(FSB)の部隊による敵対的サイバー攻撃だったことがほぼ確実であると発表しました。"
+        }
+      ],
+      "url": "https://gigazine.net/news/20261215-uk-pm-burnham-blames-fsb-for-cyber-attack-on-britain/",
+      "link": {
+        "url": "https://gigazine.net/news/20261215-uk-pm-burnham-blames-fsb-for-cyber-attack-on-britain/",
+        "title": "イギリスのバーナム首相がエネルギーインフラに対して行われたサイバー攻撃をロシアによるものだと発表",
+        "site": "gigazine.net"
+      }
+    },
+    {
+      "label": "プレゼンテーションの自己紹介に意…",
+      "points": [
+        "Zenn",
+        "zenn.dev"
+      ],
+      "lines": [
+        {
+          "say": "4件目。プレゼンテーションの自己紹介に意図を持たせる。",
+          "show": "プレゼンテーションの自己紹介に意図を持たせる"
+        },
+        {
+          "say": "こんにちは。",
+          "show": "こんにちは。"
+        }
+      ],
+      "url": "https://zenn.dev/knowledgework/articles/cdca056bf193c0",
+      "link": {
+        "url": "https://zenn.dev/knowledgework/articles/cdca056bf193c0",
+        "title": "プレゼンテーションの自己紹介に意図を持たせる",
+        "site": "zenn.dev"
+      }
+    },
+    {
+      "label": "音声合成のモデルを直接制御する手…",
+      "points": [
+        "Zenn",
+        "zenn.dev"
+      ],
+      "lines": [
+        {
+          "say": "5件目。音声合成のモデルを直接制御する手法を作ってみた。",
+          "show": "音声合成のモデルを直接制御する手法を作ってみた"
+        },
+        {
+          "say": "株式会社松尾研究所で働いている栗原です。",
+          "show": "株式会社松尾研究所で働いている栗原です。"
+        }
+      ],
+      "url": "https://zenn.dev/mkj/articles/b706cbd972e44c",
+      "link": {
+        "url": "https://zenn.dev/mkj/articles/b706cbd972e44c",
+        "title": "音声合成のモデルを直接制御する手法を作ってみた",
+        "site": "zenn.dev"
+      }
+    },
+    {
+      "label": "プログラミング言語の形式的意味論…",
+      "points": [
+        "はてなブックマーク IT",
+        "jij-inc.github.io"
+      ],
+      "lines": [
+        {
+          "say": "6件目。プログラミング言語の形式的意味論 集中講義。",
+          "show": "プログラミング言語の形式的意味論 集中講義"
+        },
+        {
+          "say": "プログラミング言語の形式的意味論 集中講義 Winskel プログラミング言語の形式的意味論入門 ＋ TaPL（8〜9.3章） JIJ の社内勉強会（2026年11月、2日間）で使…",
+          "show": "プログラミング言語の形式的意味論 集中講義 Winskel『プログラミング言語の形式的意味論入門』＋ TaPL（8〜9.3章） JIJ の社内勉強会（2026年11月、2日間）で使…"
+        }
+      ],
+      "url": "https://jij-inc.github.io/study-proglang-202611/",
+      "link": {
+        "url": "https://jij-inc.github.io/study-proglang-202611/",
+        "title": "プログラミング言語の形式的意味論 集中講義",
+        "site": "jij-inc.github.io"
+      }
+    }
+  ],
+  "closing": [
+    {
+      "say": "以上、今朝のニュースでした。",
+      "show": "以上、今朝のニュースでした。"
+    }
+  ],
+  "lines_timed": [
+    {
+      "start": 0.0,
+      "end": 6.603,
+      "show": "おはようございます。12月16日の朝のニュースをお届けします。今日は6件の話題です。",
+      "part": "opening"
+    },
+    {
+      "start": 7.353,
+      "end": 9.603,
+      "show": "砂川リチャード",
+      "part": "news:0"
+    },
+    {
+      "start": 10.353,
+      "end": 12.209,
+      "show": "島田裕巳",
+      "part": "news:1"
+    },
+    {
+      "start": 12.959,
+      "end": 20.661,
+      "show": "イギリスのバーナム首相がエネルギーインフラに対して行われたサイバー攻撃をロシアによるものだと発表",
+      "part": "news:2"
+    },
+    {
+      "start": 21.011,
+      "end": 35.507,
+      "show": "イギリスがポーランドと共同で、2026年夏に発生したエネルギーインフラへの攻撃はロシア連邦保安庁(FSB)の部隊による敵対的サイバー攻撃だったことがほぼ確実であると発表しました。",
+      "part": "news:2"
+    },
+    {
+      "start": 36.257,
+      "end": 40.182,
+      "show": "プレゼンテーションの自己紹介に意図を持たせる",
+      "part": "news:3"
+    },
+    {
+      "start": 40.532,
+      "end": 41.449,
+      "show": "こんにちは。",
+      "part": "news:3"
+    },
+    {
+      "start": 42.199,
+      "end": 47.106,
+      "show": "音声合成のモデルを直接制御する手法を作ってみた",
+      "part": "news:4"
+    },
+    {
+      "start": 47.456,
+      "end": 51.061,
+      "show": "株式会社松尾研究所で働いている栗原です。",
+      "part": "news:4"
+    },
+    {
+      "start": 51.811,
+      "end": 56.942,
+      "show": "プログラミング言語の形式的意味論 集中講義",
+      "part": "news:5"
+    },
+    {
+      "start": 57.292,
+      "end": 77.975,
+      "show": "プログラミング言語の形式的意味論 集中講義 Winskel『プログラミング言語の形式的意味論入門』＋ TaPL（8〜9.3章） JIJ の社内勉強会（2026年11月、2日間）で使…",
+      "part": "news:5"
+    },
+    {
+      "start": 78.875,
+      "end": 80.976,
+      "show": "以上、今朝のニュースでした。",
+      "part": "closing"
+    }
+  ],
+  "segments": [
+    {
+      "kind": "opening",
+      "index": -1,
+      "start": 0.0,
+      "end": 7.353
+    },
+    {
+      "kind": "news",
+      "index": 0,
+      "start": 7.353,
+      "end": 10.353
+    },
+    {
+      "kind": "news",
+      "index": 1,
+      "start": 10.353,
+      "end": 12.959
+    },
+    {
+      "kind": "news",
+      "index": 2,
+      "start": 12.959,
+      "end": 36.257
+    },
+    {
+      "kind": "news",
+      "index": 3,
+      "start": 36.257,
+      "end": 42.199
+    },
+    {
+      "kind": "news",
+      "index": 4,
+      "start": 42.199,
+      "end": 51.811
+    },
+    {
+      "kind": "news",
+      "index": 5,
+      "start": 51.811,
+      "end": 78.875
+    },
+    {
+      "kind": "closing",
+      "index": -1,
+      "start": 78.875,
+      "end": 80.976
+    }
+  ],
+  "seconds": 84.0,
+  "made_at": "2026-12-15T15:32:49.593289+00:00"
+}
