@@ -1,0 +1,275 @@
+{
+  "format": "radio/episode-1",
+  "date": "2026-12-17",
+  "title": "12月17日のネットニュース",
+  "opening": [
+    {
+      "say": "おはようございます。12月17日の朝のニュースをお届けします。今日は6件の話題です。",
+      "show": "おはようございます。12月17日の朝のニュースをお届けします。今日は6件の話題です。"
+    }
+  ],
+  "news": [
+    {
+      "label": "プーチン治世の来し方行く末",
+      "points": [
+        "はてなブックマーク 総合",
+        "anond.hatelabo.jp"
+      ],
+      "lines": [
+        {
+          "say": "1件目。プーチン治世の来し方行く末。",
+          "show": "プーチン治世の来し方行く末"
+        },
+        {
+          "say": "プーチンの 強大なロシア の夢は、すでに粉々に砕け散った 二十数年前、プーチンがロシアの政権を引き継いだばかりの頃、彼は壮大な政治的ビジョンを描いていた。",
+          "show": "プーチンの「強大なロシア」の夢は、すでに粉々に砕け散った 二十数年前、プーチンがロシアの政権を引き継いだばかりの頃、彼は壮大な政治的ビジョンを描いていた。"
+        }
+      ],
+      "url": "https://anond.hatelabo.jp/20261216220902",
+      "link": {
+        "url": "https://anond.hatelabo.jp/20261216220902",
+        "title": "プーチン治世の来し方行く末",
+        "site": "anond.hatelabo.jp"
+      }
+    },
+    {
+      "label": "鬼滅の刃",
+      "points": [
+        "Google Trends JP",
+        "trends.google.com"
+      ],
+      "lines": [
+        {
+          "say": "2件目。鬼滅の刃。",
+          "show": "鬼滅の刃"
+        }
+      ],
+      "url": "https://trends.google.com/trending/rss?geo=JP",
+      "link": {
+        "url": "https://trends.google.com/trending/rss?geo=JP",
+        "title": "鬼滅の刃",
+        "site": "trends.google.com"
+      }
+    },
+    {
+      "label": "日食",
+      "points": [
+        "Google Trends JP",
+        "trends.google.com"
+      ],
+      "lines": [
+        {
+          "say": "3件目。日食。",
+          "show": "日食"
+        }
+      ],
+      "url": "https://trends.google.com/trending/rss?geo=JP",
+      "link": {
+        "url": "https://trends.google.com/trending/rss?geo=JP",
+        "title": "日食",
+        "site": "trends.google.com"
+      }
+    },
+    {
+      "label": "海賊版マンガサイトのドメインを日…",
+      "points": [
+        "GIGAZINE",
+        "gigazine.net"
+      ],
+      "lines": [
+        {
+          "say": "4件目。海賊版マンガサイトのドメインを日本の著作権団体が取得して合法なサイトに誘導するページに変更。",
+          "show": "海賊版マンガサイトのドメインを日本の著作権団体が取得して合法なサイトに誘導するページに変更"
+        },
+        {
+          "say": "日本コンテンツの海外展開の促進と海賊版対策を目的に設立された団体 一般社団法人コンテンツ海外流通促進機構(CODA) は、刑事摘発されて閉鎖された海賊版サイトのURLを取得し、公式…",
+          "show": "日本コンテンツの海外展開の促進と海賊版対策を目的に設立された団体「一般社団法人コンテンツ海外流通促進機構(CODA)」は、刑事摘発されて閉鎖された海賊版サイトのURLを取得し、公式…"
+        }
+      ],
+      "url": "https://gigazine.net/news/20261216-coda-pirates-domains/",
+      "link": {
+        "url": "https://gigazine.net/news/20261216-coda-pirates-domains/",
+        "title": "海賊版マンガサイトのドメインを日本の著作権団体が取得して合法なサイトに誘導するページに変更",
+        "site": "gigazine.net"
+      }
+    },
+    {
+      "label": "国際的な犯罪組織はAIや仮想通貨…",
+      "points": [
+        "GIGAZINE",
+        "gigazine.net"
+      ],
+      "lines": [
+        {
+          "say": "5件目。国際的な犯罪組織はAIや仮想通貨マイニングに使われるハードウェアを盗むため輸送中のトラックを狙っている。",
+          "show": "国際的な犯罪組織はAIや仮想通貨マイニングに使われるハードウェアを盗むため輸送中のトラックを狙っている"
+        },
+        {
+          "say": "近年は世界的なAI需要の増加に伴い、AIのトレーニングや実行に使われるチップの価格が高騰しています。",
+          "show": "近年は世界的なAI需要の増加に伴い、AIのトレーニングや実行に使われるチップの価格が高騰しています。"
+        }
+      ],
+      "url": "https://gigazine.net/news/20261216-cargo-theft-surges-ai-chips-crypto/",
+      "link": {
+        "url": "https://gigazine.net/news/20261216-cargo-theft-surges-ai-chips-crypto/",
+        "title": "国際的な犯罪組織はAIや仮想通貨マイニングに使われるハードウェアを盗むため輸送中のトラックを狙っている",
+        "site": "gigazine.net"
+      }
+    },
+    {
+      "label": "当院のポリシーと最終警告｜タニム…",
+      "points": [
+        "はてなブックマーク 総合",
+        "tanimuraiin.jp"
+      ],
+      "lines": [
+        {
+          "say": "6件目。当院のポリシーと最終警告 タニムラ医院。",
+          "show": "当院のポリシーと最終警告｜タニムラ医院"
+        },
+        {
+          "say": "本年（令和8年12月1日）より、医療券の利用者（生活保護を受給されている方）の新患診察申し込みを停止し、全件お断りいたします。",
+          "show": "本年（令和8年12月1日）より、医療券の利用者（生活保護を受給されている方）の新患診察申し込みを停止し、全件お断りいたします。"
+        }
+      ],
+      "url": "https://tanimuraiin.jp/app/policy-warning",
+      "link": {
+        "url": "https://tanimuraiin.jp/app/policy-warning",
+        "title": "当院のポリシーと最終警告｜タニムラ医院",
+        "site": "tanimuraiin.jp"
+      }
+    }
+  ],
+  "closing": [
+    {
+      "say": "以上、今朝のニュースでした。",
+      "show": "以上、今朝のニュースでした。"
+    }
+  ],
+  "lines_timed": [
+    {
+      "start": 0.0,
+      "end": 6.635,
+      "show": "おはようございます。12月17日の朝のニュースをお届けします。今日は6件の話題です。",
+      "part": "opening"
+    },
+    {
+      "start": 7.385,
+      "end": 10.638,
+      "show": "プーチン治世の来し方行く末",
+      "part": "news:0"
+    },
+    {
+      "start": 10.988,
+      "end": 23.895,
+      "show": "プーチンの「強大なロシア」の夢は、すでに粉々に砕け散った 二十数年前、プーチンがロシアの政権を引き継いだばかりの頃、彼は壮大な政治的ビジョンを描いていた。",
+      "part": "news:0"
+    },
+    {
+      "start": 24.645,
+      "end": 26.49,
+      "show": "鬼滅の刃",
+      "part": "news:1"
+    },
+    {
+      "start": 27.24,
+      "end": 28.957,
+      "show": "日食",
+      "part": "news:2"
+    },
+    {
+      "start": 29.707,
+      "end": 37.814,
+      "show": "海賊版マンガサイトのドメインを日本の著作権団体が取得して合法なサイトに誘導するページに変更",
+      "part": "news:3"
+    },
+    {
+      "start": 38.164,
+      "end": 55.849,
+      "show": "日本コンテンツの海外展開の促進と海賊版対策を目的に設立された団体「一般社団法人コンテンツ海外流通促進機構(CODA)」は、刑事摘発されて閉鎖された海賊版サイトのURLを取得し、公式…",
+      "part": "news:3"
+    },
+    {
+      "start": 56.599,
+      "end": 65.186,
+      "show": "国際的な犯罪組織はAIや仮想通貨マイニングに使われるハードウェアを盗むため輸送中のトラックを狙っている",
+      "part": "news:4"
+    },
+    {
+      "start": 65.536,
+      "end": 73.76,
+      "show": "近年は世界的なAI需要の増加に伴い、AIのトレーニングや実行に使われるチップの価格が高騰しています。",
+      "part": "news:4"
+    },
+    {
+      "start": 74.51,
+      "end": 78.937,
+      "show": "当院のポリシーと最終警告｜タニムラ医院",
+      "part": "news:5"
+    },
+    {
+      "start": 79.287,
+      "end": 91.788,
+      "show": "本年（令和8年12月1日）より、医療券の利用者（生活保護を受給されている方）の新患診察申し込みを停止し、全件お断りいたします。",
+      "part": "news:5"
+    },
+    {
+      "start": 92.688,
+      "end": 94.789,
+      "show": "以上、今朝のニュースでした。",
+      "part": "closing"
+    }
+  ],
+  "segments": [
+    {
+      "kind": "opening",
+      "index": -1,
+      "start": 0.0,
+      "end": 7.385
+    },
+    {
+      "kind": "news",
+      "index": 0,
+      "start": 7.385,
+      "end": 24.645
+    },
+    {
+      "kind": "news",
+      "index": 1,
+      "start": 24.645,
+      "end": 27.24
+    },
+    {
+      "kind": "news",
+      "index": 2,
+      "start": 27.24,
+      "end": 29.707
+    },
+    {
+      "kind": "news",
+      "index": 3,
+      "start": 29.707,
+      "end": 56.599
+    },
+    {
+      "kind": "news",
+      "index": 4,
+      "start": 56.599,
+      "end": 74.51
+    },
+    {
+      "kind": "news",
+      "index": 5,
+      "start": 74.51,
+      "end": 92.688
+    },
+    {
+      "kind": "closing",
+      "index": -1,
+      "start": 92.688,
+      "end": 94.789
+    }
+  ],
+  "seconds": 97.8,
+  "made_at": "2026-12-17T01:52:02.076589+00:00"
+}
