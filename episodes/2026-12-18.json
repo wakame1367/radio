@@ -1,0 +1,265 @@
+{
+  "format": "radio/episode-1",
+  "date": "2026-12-18",
+  "title": "12月18日のネットニュース",
+  "opening": [
+    {
+      "say": "おはようございます。12月18日の朝のニュースをお届けします。今日は6件の話題です。",
+      "show": "おはようございます。12月18日の朝のニュースをお届けします。今日は6件の話題です。"
+    }
+  ],
+  "news": [
+    {
+      "label": "マクドナルドのレギュラーメニュー…",
+      "points": [
+        "はてなブックマーク 総合",
+        "anond.hatelabo.jp"
+      ],
+      "lines": [
+        {
+          "say": "1件目。マクドナルドのレギュラーメニュー格付け。",
+          "show": "マクドナルドのレギュラーメニュー格付け"
+        },
+        {
+          "say": "◎はじめに マクドナルド大好きおじさんです。",
+          "show": "◎はじめに マクドナルド大好きおじさんです。"
+        }
+      ],
+      "url": "https://anond.hatelabo.jp/20261217193326",
+      "link": {
+        "url": "https://anond.hatelabo.jp/20261217193326",
+        "title": "マクドナルドのレギュラーメニュー格付け",
+        "site": "anond.hatelabo.jp"
+      }
+    },
+    {
+      "label": "年賀状",
+      "points": [
+        "Google Trends JP",
+        "trends.google.com"
+      ],
+      "lines": [
+        {
+          "say": "2件目。年賀状。",
+          "show": "年賀状"
+        }
+      ],
+      "url": "https://trends.google.com/trending/rss?geo=JP",
+      "link": {
+        "url": "https://trends.google.com/trending/rss?geo=JP",
+        "title": "年賀状",
+        "site": "trends.google.com"
+      }
+    },
+    {
+      "label": "節約",
+      "points": [
+        "Google Trends JP",
+        "trends.google.com"
+      ],
+      "lines": [
+        {
+          "say": "3件目。節約。",
+          "show": "節約"
+        }
+      ],
+      "url": "https://trends.google.com/trending/rss?geo=JP",
+      "link": {
+        "url": "https://trends.google.com/trending/rss?geo=JP",
+        "title": "節約",
+        "site": "trends.google.com"
+      }
+    },
+    {
+      "label": "その個人情報、手放せます。住所を…",
+      "points": [
+        "Zenn",
+        "zenn.dev"
+      ],
+      "lines": [
+        {
+          "say": "4件目。その個人情報、手放せます。住所を持たずに配送できる設計。",
+          "show": "その個人情報、手放せます。住所を持たずに配送できる設計"
+        },
+        {
+          "say": "昨今の漏洩祭りを考えると、個人情報は持てばもつほど危ないものになってきています。",
+          "show": "昨今の漏洩祭りを考えると、個人情報は持てばもつほど危ないものになってきています。"
+        }
+      ],
+      "url": "https://zenn.dev/pandanoir/articles/payment-token-official-name",
+      "link": {
+        "url": "https://zenn.dev/pandanoir/articles/payment-token-official-name",
+        "title": "その個人情報、手放せます。住所を持たずに配送できる設計",
+        "site": "zenn.dev"
+      }
+    },
+    {
+      "label": "若手医師が作った紹介状に「かなり…",
+      "points": [
+        "はてなブックマーク 総合",
+        "togetter.com"
+      ],
+      "lines": [
+        {
+          "say": "5件目。若手医師が作った紹介状に かなり言い返してくる人なので注意 とあったので、患者が家で勝手に読んだ時に揉めるから 熱心なご家族です と書いて、とアドバイスした。",
+          "show": "若手医師が作った紹介状に「かなり言い返してくる人なので注意」とあったので、患者が家で勝手に読んだ時に揉めるから「熱心なご家族です」と書いて、とアドバイスした"
+        }
+      ],
+      "url": "https://togetter.com/li/2785377",
+      "link": {
+        "url": "https://togetter.com/li/2785377",
+        "title": "若手医師が作った紹介状に「かなり言い返してくる人なので注意」とあったので、患者が家で勝手に読んだ時に揉めるから「熱心なご家族です」と書いて、とアドバイスした",
+        "site": "togetter.com"
+      }
+    },
+    {
+      "label": "ローカルLLMのコーディングエー…",
+      "points": [
+        "Zenn",
+        "zenn.dev"
+      ],
+      "lines": [
+        {
+          "say": "6件目。ローカルLLMのコーディングエージェントを試してみた。",
+          "show": "ローカルLLMのコーディングエージェントを試してみた"
+        },
+        {
+          "say": "この記事は、mediba Advent Calendar 2026 の18日目の記事です。",
+          "show": "この記事は、mediba Advent Calendar 2026 の18日目の記事です。"
+        }
+      ],
+      "url": "https://zenn.dev/mediba/articles/bda41840a0f52f",
+      "link": {
+        "url": "https://zenn.dev/mediba/articles/bda41840a0f52f",
+        "title": "ローカルLLMのコーディングエージェントを試してみた",
+        "site": "zenn.dev"
+      }
+    }
+  ],
+  "closing": [
+    {
+      "say": "以上、今朝のニュースでした。",
+      "show": "以上、今朝のニュースでした。"
+    }
+  ],
+  "lines_timed": [
+    {
+      "start": 0.0,
+      "end": 6.645,
+      "show": "おはようございます。12月18日の朝のニュースをお届けします。今日は6件の話題です。",
+      "part": "opening"
+    },
+    {
+      "start": 7.395,
+      "end": 10.713,
+      "show": "マクドナルドのレギュラーメニュー格付け",
+      "part": "news:0"
+    },
+    {
+      "start": 11.063,
+      "end": 14.039,
+      "show": "◎はじめに マクドナルド大好きおじさんです。",
+      "part": "news:0"
+    },
+    {
+      "start": 14.789,
+      "end": 16.506,
+      "show": "年賀状",
+      "part": "news:1"
+    },
+    {
+      "start": 17.256,
+      "end": 19.005,
+      "show": "節約",
+      "part": "news:2"
+    },
+    {
+      "start": 19.755,
+      "end": 25.803,
+      "show": "その個人情報、手放せます。住所を持たずに配送できる設計",
+      "part": "news:3"
+    },
+    {
+      "start": 26.153,
+      "end": 32.447,
+      "show": "昨今の漏洩祭りを考えると、個人情報は持てばもつほど危ないものになってきています。",
+      "part": "news:3"
+    },
+    {
+      "start": 33.197,
+      "end": 46.647,
+      "show": "若手医師が作った紹介状に「かなり言い返してくる人なので注意」とあったので、患者が家で勝手に読んだ時に揉めるから「熱心なご家族です」と書いて、とアドバイスした",
+      "part": "news:4"
+    },
+    {
+      "start": 47.397,
+      "end": 51.867,
+      "show": "ローカルLLMのコーディングエージェントを試してみた",
+      "part": "news:5"
+    },
+    {
+      "start": 52.217,
+      "end": 61.017,
+      "show": "この記事は、mediba Advent Calendar 2026 の18日目の記事です。",
+      "part": "news:5"
+    },
+    {
+      "start": 61.917,
+      "end": 64.018,
+      "show": "以上、今朝のニュースでした。",
+      "part": "closing"
+    }
+  ],
+  "segments": [
+    {
+      "kind": "opening",
+      "index": -1,
+      "start": 0.0,
+      "end": 7.395
+    },
+    {
+      "kind": "news",
+      "index": 0,
+      "start": 7.395,
+      "end": 14.789
+    },
+    {
+      "kind": "news",
+      "index": 1,
+      "start": 14.789,
+      "end": 17.256
+    },
+    {
+      "kind": "news",
+      "index": 2,
+      "start": 17.256,
+      "end": 19.755
+    },
+    {
+      "kind": "news",
+      "index": 3,
+      "start": 19.755,
+      "end": 33.197
+    },
+    {
+      "kind": "news",
+      "index": 4,
+      "start": 33.197,
+      "end": 47.397
+    },
+    {
+      "kind": "news",
+      "index": 5,
+      "start": 47.397,
+      "end": 61.917
+    },
+    {
+      "kind": "closing",
+      "index": -1,
+      "start": 61.917,
+      "end": 64.018
+    }
+  ],
+  "seconds": 67.0,
+  "made_at": "2026-12-18T00:52:27.375293+00:00"
+}
