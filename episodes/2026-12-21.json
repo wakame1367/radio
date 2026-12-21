@@ -1,0 +1,275 @@
+{
+  "format": "radio/episode-1",
+  "date": "2026-12-21",
+  "title": "12月21日のネットニュース",
+  "opening": [
+    {
+      "say": "おはようございます。12月21日の朝のニュースをお届けします。今日は6件の話題です。",
+      "show": "おはようございます。12月21日の朝のニュースをお届けします。今日は6件の話題です。"
+    }
+  ],
+  "news": [
+    {
+      "label": "日本抜きで発展する日本のアイドル…",
+      "points": [
+        "はてなブックマーク 総合",
+        "anond.hatelabo.jp"
+      ],
+      "lines": [
+        {
+          "say": "1件目。日本抜きで発展する日本のアイドル文化。",
+          "show": "日本抜きで発展する日本のアイドル文化"
+        },
+        {
+          "say": "今年9月、欧米の女性VTuber5人が a:VEnue というアイドルグループを結成した。",
+          "show": "今年9月、欧米の女性VTuber5人が「a:VEnue」というアイドルグループを結成した。"
+        }
+      ],
+      "url": "https://anond.hatelabo.jp/20261221061621",
+      "link": {
+        "url": "https://anond.hatelabo.jp/20261221061621",
+        "title": "日本抜きで発展する日本のアイドル文化",
+        "site": "anond.hatelabo.jp"
+      }
+    },
+    {
+      "label": "好きな人と付き合うって実際どんな…",
+      "points": [
+        "はてなブックマーク 総合",
+        "anond.hatelabo.jp"
+      ],
+      "lines": [
+        {
+          "say": "2件目。好きな人と付き合うって実際どんな感じなんだろう。",
+          "show": "好きな人と付き合うって実際どんな感じなんだろう"
+        },
+        {
+          "say": "さっき 付き合った経験がないと同棲の経済メリットや幸せを想像できないって話を聞いたんだけどさ たしかにそう マンガやアニメの恋愛はフィクションだし 大学時代の友達は男女交際でどんな…",
+          "show": "さっき 付き合った経験がないと同棲の経済メリットや幸せを想像できないって話を聞いたんだけどさ たしかにそう マンガやアニメの恋愛はフィクションだし 大学時代の友達は男女交際でどんな…"
+        }
+      ],
+      "url": "https://anond.hatelabo.jp/20261220092753",
+      "link": {
+        "url": "https://anond.hatelabo.jp/20261220092753",
+        "title": "好きな人と付き合うって実際どんな感じなんだろう",
+        "site": "anond.hatelabo.jp"
+      }
+    },
+    {
+      "label": "セブンティーンアイス",
+      "points": [
+        "Google Trends JP",
+        "trends.google.com"
+      ],
+      "lines": [
+        {
+          "say": "3件目。セブンティーンアイス。",
+          "show": "セブンティーンアイス"
+        }
+      ],
+      "url": "https://trends.google.com/trending/rss?geo=JP",
+      "link": {
+        "url": "https://trends.google.com/trending/rss?geo=JP",
+        "title": "セブンティーンアイス",
+        "site": "trends.google.com"
+      }
+    },
+    {
+      "label": "し",
+      "points": [
+        "Google Trends JP",
+        "trends.google.com"
+      ],
+      "lines": [
+        {
+          "say": "4件目。し。",
+          "show": "し"
+        }
+      ],
+      "url": "https://trends.google.com/trending/rss?geo=JP",
+      "link": {
+        "url": "https://trends.google.com/trending/rss?geo=JP",
+        "title": "し",
+        "site": "trends.google.com"
+      }
+    },
+    {
+      "label": "複数プロジェクトを並行で回すとき…",
+      "points": [
+        "Zenn",
+        "zenn.dev"
+      ],
+      "lines": [
+        {
+          "say": "5件目。複数プロジェクトを並行で回すときに意識していたこと。",
+          "show": "複数プロジェクトを並行で回すときに意識していたこと"
+        },
+        {
+          "say": "こんにちは、e-dash エンジニアの imue です。",
+          "show": "こんにちは、e-dash エンジニアの imue です。"
+        }
+      ],
+      "url": "https://zenn.dev/edash_tech_blog/articles/5f6726b16ffd0c",
+      "link": {
+        "url": "https://zenn.dev/edash_tech_blog/articles/5f6726b16ffd0c",
+        "title": "複数プロジェクトを並行で回すときに意識していたこと",
+        "site": "zenn.dev"
+      }
+    },
+    {
+      "label": "IPA、年末年始の長期休暇期間に…",
+      "points": [
+        "Publickey",
+        "www.publickey1.jp"
+      ],
+      "lines": [
+        {
+          "say": "6件目。IPA、年末年始の長期休暇期間におけるセキュリティ対策について 対応方針や手順をあらかじめ定めるよう準備を 、企業の経営者らに警鐘。",
+          "show": "IPA、年末年始の長期休暇期間におけるセキュリティ対策について「対応方針や手順をあらかじめ定めるよう準備を」、企業の経営者らに警鐘"
+        },
+        {
+          "say": "経済産業省所管のIT政策実施機関であるIPA（独立行政法人 情報処理機構）は、年末年始の長期休暇における企業などのセキュリティ対策について、あらかじめ万全な準備をするように企業経営…",
+          "show": "経済産業省所管のIT政策実施機関であるIPA（独立行政法人 情報処理機構）は、年末年始の長期休暇における企業などのセキュリティ対策について、あらかじめ万全な準備をするように企業経営…"
+        }
+      ],
+      "url": "https://www.publickey1.jp/blog/26/ipa_2.html",
+      "link": {
+        "url": "https://www.publickey1.jp/blog/26/ipa_2.html",
+        "title": "IPA、年末年始の長期休暇期間におけるセキュリティ対策について「対応方針や手順をあらかじめ定めるよう準備を」、企業の経営者らに警鐘",
+        "site": "www.publickey1.jp"
+      }
+    }
+  ],
+  "closing": [
+    {
+      "say": "以上、今朝のニュースでした。",
+      "show": "以上、今朝のニュースでした。"
+    }
+  ],
+  "lines_timed": [
+    {
+      "start": 0.0,
+      "end": 6.763,
+      "show": "おはようございます。12月21日の朝のニュースをお届けします。今日は6件の話題です。",
+      "part": "opening"
+    },
+    {
+      "start": 7.513,
+      "end": 11.491,
+      "show": "日本抜きで発展する日本のアイドル文化",
+      "part": "news:0"
+    },
+    {
+      "start": 11.841,
+      "end": 20.993,
+      "show": "今年9月、欧米の女性VTuber5人が「a:VEnue」というアイドルグループを結成した。",
+      "part": "news:0"
+    },
+    {
+      "start": 21.743,
+      "end": 25.85,
+      "show": "好きな人と付き合うって実際どんな感じなんだろう",
+      "part": "news:1"
+    },
+    {
+      "start": 26.2,
+      "end": 40.579,
+      "show": "さっき 付き合った経験がないと同棲の経済メリットや幸せを想像できないって話を聞いたんだけどさ たしかにそう マンガやアニメの恋愛はフィクションだし 大学時代の友達は男女交際でどんな…",
+      "part": "news:1"
+    },
+    {
+      "start": 41.329,
+      "end": 43.622,
+      "show": "セブンティーンアイス",
+      "part": "news:2"
+    },
+    {
+      "start": 44.372,
+      "end": 45.833,
+      "show": "し",
+      "part": "news:3"
+    },
+    {
+      "start": 46.583,
+      "end": 51.287,
+      "show": "複数プロジェクトを並行で回すときに意識していたこと",
+      "part": "news:4"
+    },
+    {
+      "start": 51.637,
+      "end": 58.016,
+      "show": "こんにちは、e-dash エンジニアの imue です。",
+      "part": "news:4"
+    },
+    {
+      "start": 58.766,
+      "end": 70.841,
+      "show": "IPA、年末年始の長期休暇期間におけるセキュリティ対策について「対応方針や手順をあらかじめ定めるよう準備を」、企業の経営者らに警鐘",
+      "part": "news:5"
+    },
+    {
+      "start": 71.191,
+      "end": 87.809,
+      "show": "経済産業省所管のIT政策実施機関であるIPA（独立行政法人 情報処理機構）は、年末年始の長期休暇における企業などのセキュリティ対策について、あらかじめ万全な準備をするように企業経営…",
+      "part": "news:5"
+    },
+    {
+      "start": 88.709,
+      "end": 90.811,
+      "show": "以上、今朝のニュースでした。",
+      "part": "closing"
+    }
+  ],
+  "segments": [
+    {
+      "kind": "opening",
+      "index": -1,
+      "start": 0.0,
+      "end": 7.513
+    },
+    {
+      "kind": "news",
+      "index": 0,
+      "start": 7.513,
+      "end": 21.743
+    },
+    {
+      "kind": "news",
+      "index": 1,
+      "start": 21.743,
+      "end": 41.329
+    },
+    {
+      "kind": "news",
+      "index": 2,
+      "start": 41.329,
+      "end": 44.372
+    },
+    {
+      "kind": "news",
+      "index": 3,
+      "start": 44.372,
+      "end": 46.583
+    },
+    {
+      "kind": "news",
+      "index": 4,
+      "start": 46.583,
+      "end": 58.766
+    },
+    {
+      "kind": "news",
+      "index": 5,
+      "start": 58.766,
+      "end": 88.709
+    },
+    {
+      "kind": "closing",
+      "index": -1,
+      "start": 88.709,
+      "end": 90.811
+    }
+  ],
+  "seconds": 93.8,
+  "made_at": "2026-12-21T00:34:07.094562+00:00"
+}
