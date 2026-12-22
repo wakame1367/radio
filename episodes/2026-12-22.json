@@ -1,0 +1,275 @@
+{
+  "format": "radio/episode-1",
+  "date": "2026-12-22",
+  "title": "12月22日のネットニュース",
+  "opening": [
+    {
+      "say": "おはようございます。12月22日の朝のニュースをお届けします。今日は6件の話題です。",
+      "show": "おはようございます。12月22日の朝のニュースをお届けします。今日は6件の話題です。"
+    }
+  ],
+  "news": [
+    {
+      "label": "喫煙",
+      "points": [
+        "Google Trends JP",
+        "trends.google.com"
+      ],
+      "lines": [
+        {
+          "say": "1件目。喫煙。",
+          "show": "喫煙"
+        }
+      ],
+      "url": "https://trends.google.com/trending/rss?geo=JP",
+      "link": {
+        "url": "https://trends.google.com/trending/rss?geo=JP",
+        "title": "喫煙",
+        "site": "trends.google.com"
+      }
+    },
+    {
+      "label": "中島みゆき",
+      "points": [
+        "Google Trends JP",
+        "trends.google.com"
+      ],
+      "lines": [
+        {
+          "say": "2件目。中島みゆき。",
+          "show": "中島みゆき"
+        }
+      ],
+      "url": "https://trends.google.com/trending/rss?geo=JP",
+      "link": {
+        "url": "https://trends.google.com/trending/rss?geo=JP",
+        "title": "中島みゆき",
+        "site": "trends.google.com"
+      }
+    },
+    {
+      "label": "止まらないプログレスバーの作り方",
+      "points": [
+        "Zenn",
+        "zenn.dev"
+      ],
+      "lines": [
+        {
+          "say": "3件目。止まらないプログレスバーの作り方。",
+          "show": "止まらないプログレスバーの作り方"
+        },
+        {
+          "say": "この記事は LITALICO Advent Calendar 2026 の記事になります。",
+          "show": "この記事は LITALICO Advent Calendar 2026 の記事になります。"
+        }
+      ],
+      "url": "https://zenn.dev/litalico/articles/57dffb4d44dd40",
+      "link": {
+        "url": "https://zenn.dev/litalico/articles/57dffb4d44dd40",
+        "title": "止まらないプログレスバーの作り方",
+        "site": "zenn.dev"
+      }
+    },
+    {
+      "label": "プロダクトエンジニアは、どこまで…",
+      "points": [
+        "Zenn",
+        "zenn.dev"
+      ],
+      "lines": [
+        {
+          "say": "4件目。プロダクトエンジニアは、どこまで仕様を決めていいのか。",
+          "show": "プロダクトエンジニアは、どこまで仕様を決めていいのか"
+        },
+        {
+          "say": "この記事は MOSH Advent Calendar 2026 の 21 日目の記事です。",
+          "show": "この記事は MOSH Advent Calendar 2026 の 21 日目の記事です。"
+        }
+      ],
+      "url": "https://zenn.dev/moshjp/articles/588e00d307a531",
+      "link": {
+        "url": "https://zenn.dev/moshjp/articles/588e00d307a531",
+        "title": "プロダクトエンジニアは、どこまで仕様を決めていいのか",
+        "site": "zenn.dev"
+      }
+    },
+    {
+      "label": "人生で初めての経験なんですけどエ…",
+      "points": [
+        "はてなブックマーク 総合",
+        "togetter.com"
+      ],
+      "lines": [
+        {
+          "say": "5件目。人生で初めての経験なんですけどエアコンから鳥の足が出てる→経験者の声 1週間程度放置してたら部屋の中が動物園の匂いに変わって体調崩しました。",
+          "show": "人生で初めての経験なんですけどエアコンから鳥の足が出てる→経験者の声「1週間程度放置してたら部屋の中が動物園の匂いに変わって体調崩しました」"
+        },
+        {
+          "say": "るた 𓂋𓅱𓏏𓄿 @ruuuuuuuuuuta これはまず衛生面、感染症とか、恐ろしい。",
+          "show": "るた 𓂋𓅱𓏏𓄿 @ruuuuuuuuuuta これはまず衛生面、感染症とか、恐ろしい。"
+        }
+      ],
+      "url": "https://togetter.com/li/2787420",
+      "link": {
+        "url": "https://togetter.com/li/2787420",
+        "title": "人生で初めての経験なんですけどエアコンから鳥の足が出てる→経験者の声「1週間程度放置してたら部屋の中が動物園の匂いに変わって体調崩しました」",
+        "site": "togetter.com"
+      }
+    },
+    {
+      "label": "陸自3尉死亡、小泉防衛相が辞めれ…",
+      "points": [
+        "はてなブックマーク 総合",
+        "www.sankei.com"
+      ],
+      "lines": [
+        {
+          "say": "6件目。陸自3尉死亡、小泉防衛相が辞めれば責任を果たせるのか 真相究明も組織改革も道半ば。",
+          "show": "陸自3尉死亡、小泉防衛相が辞めれば責任を果たせるのか 真相究明も組織改革も道半ば"
+        },
+        {
+          "say": "ただいまメンテナンス中です メンテナンスのため、会員のログイン機能を一時停止しております。",
+          "show": "ただいまメンテナンス中です メンテナンスのため、会員のログイン機能を一時停止しております。"
+        }
+      ],
+      "url": "https://www.sankei.com/article/20261221-7XDA22JJGZGIBLJJZRJDW5TUYY/?outputType=asynd",
+      "link": {
+        "url": "https://www.sankei.com/article/20261221-7XDA22JJGZGIBLJJZRJDW5TUYY/?outputType=asynd",
+        "title": "陸自3尉死亡、小泉防衛相が辞めれば責任を果たせるのか 真相究明も組織改革も道半ば",
+        "site": "www.sankei.com"
+      }
+    }
+  ],
+  "closing": [
+    {
+      "say": "以上、今朝のニュースでした。",
+      "show": "以上、今朝のニュースでした。"
+    }
+  ],
+  "lines_timed": [
+    {
+      "start": 0.0,
+      "end": 6.635,
+      "show": "おはようございます。12月22日の朝のニュースをお届けします。今日は6件の話題です。",
+      "part": "opening"
+    },
+    {
+      "start": 7.385,
+      "end": 9.145,
+      "show": "喫煙",
+      "part": "news:0"
+    },
+    {
+      "start": 9.895,
+      "end": 11.953,
+      "show": "中島みゆき",
+      "part": "news:1"
+    },
+    {
+      "start": 12.703,
+      "end": 15.967,
+      "show": "止まらないプログレスバーの作り方",
+      "part": "news:2"
+    },
+    {
+      "start": 16.317,
+      "end": 24.712,
+      "show": "この記事は LITALICO Advent Calendar 2026 の記事になります。",
+      "part": "news:2"
+    },
+    {
+      "start": 25.462,
+      "end": 30.091,
+      "show": "プロダクトエンジニアは、どこまで仕様を決めていいのか",
+      "part": "news:3"
+    },
+    {
+      "start": 30.441,
+      "end": 39.999,
+      "show": "この記事は MOSH Advent Calendar 2026 の 21 日目の記事です。",
+      "part": "news:3"
+    },
+    {
+      "start": 40.749,
+      "end": 53.325,
+      "show": "人生で初めての経験なんですけどエアコンから鳥の足が出てる→経験者の声「1週間程度放置してたら部屋の中が動物園の匂いに変わって体調崩しました」",
+      "part": "news:4"
+    },
+    {
+      "start": 53.675,
+      "end": 62.101,
+      "show": "るた 𓂋𓅱𓏏𓄿 @ruuuuuuuuuuta これはまず衛生面、感染症とか、恐ろしい。",
+      "part": "news:4"
+    },
+    {
+      "start": 62.851,
+      "end": 71.662,
+      "show": "陸自3尉死亡、小泉防衛相が辞めれば責任を果たせるのか 真相究明も組織改革も道半ば",
+      "part": "news:5"
+    },
+    {
+      "start": 72.012,
+      "end": 78.465,
+      "show": "ただいまメンテナンス中です メンテナンスのため、会員のログイン機能を一時停止しております。",
+      "part": "news:5"
+    },
+    {
+      "start": 79.365,
+      "end": 81.467,
+      "show": "以上、今朝のニュースでした。",
+      "part": "closing"
+    }
+  ],
+  "segments": [
+    {
+      "kind": "opening",
+      "index": -1,
+      "start": 0.0,
+      "end": 7.385
+    },
+    {
+      "kind": "news",
+      "index": 0,
+      "start": 7.385,
+      "end": 9.895
+    },
+    {
+      "kind": "news",
+      "index": 1,
+      "start": 9.895,
+      "end": 12.703
+    },
+    {
+      "kind": "news",
+      "index": 2,
+      "start": 12.703,
+      "end": 25.462
+    },
+    {
+      "kind": "news",
+      "index": 3,
+      "start": 25.462,
+      "end": 40.749
+    },
+    {
+      "kind": "news",
+      "index": 4,
+      "start": 40.749,
+      "end": 62.851
+    },
+    {
+      "kind": "news",
+      "index": 5,
+      "start": 62.851,
+      "end": 79.365
+    },
+    {
+      "kind": "closing",
+      "index": -1,
+      "start": 79.365,
+      "end": 81.467
+    }
+  ],
+  "seconds": 84.5,
+  "made_at": "2026-12-22T02:47:45.734163+00:00"
+}
