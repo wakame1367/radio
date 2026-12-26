@@ -1,0 +1,275 @@
+{
+  "format": "radio/episode-1",
+  "date": "2026-12-26",
+  "title": "12月26日のネットニュース",
+  "opening": [
+    {
+      "say": "おはようございます。12月26日の朝のニュースをお届けします。今日は6件の話題です。",
+      "show": "おはようございます。12月26日の朝のニュースをお届けします。今日は6件の話題です。"
+    }
+  ],
+  "news": [
+    {
+      "label": "中田英寿",
+      "points": [
+        "Google Trends JP",
+        "trends.google.com"
+      ],
+      "lines": [
+        {
+          "say": "1件目。中田英寿。",
+          "show": "中田英寿"
+        }
+      ],
+      "url": "https://trends.google.com/trending/rss?geo=JP",
+      "link": {
+        "url": "https://trends.google.com/trending/rss?geo=JP",
+        "title": "中田英寿",
+        "site": "trends.google.com"
+      }
+    },
+    {
+      "label": "コーヒー",
+      "points": [
+        "Google Trends JP",
+        "trends.google.com"
+      ],
+      "lines": [
+        {
+          "say": "2件目。コーヒー。",
+          "show": "コーヒー"
+        }
+      ],
+      "url": "https://trends.google.com/trending/rss?geo=JP",
+      "link": {
+        "url": "https://trends.google.com/trending/rss?geo=JP",
+        "title": "コーヒー",
+        "site": "trends.google.com"
+      }
+    },
+    {
+      "label": "なぜクリスマスソングは頭から離れ…",
+      "points": [
+        "GIGAZINE",
+        "gigazine.net"
+      ],
+      "lines": [
+        {
+          "say": "3件目。なぜクリスマスソングは頭から離れなくなるのか。",
+          "show": "なぜクリスマスソングは頭から離れなくなるのか"
+        },
+        {
+          "say": "Santa Claus Is Coming to Town♪ と歌う曲や、 ジングルベル♪ と歌う曲など、冬になると決まってあちこちから クリスマスソング が聞こえてきます。",
+          "show": "「Santa Claus Is Coming to Town♪」と歌う曲や、「ジングルベル♪」と歌う曲など、冬になると決まってあちこちから「クリスマスソング」が聞こえてきます。"
+        }
+      ],
+      "url": "https://gigazine.net/news/20261226-holiday-song-stuck-heads/",
+      "link": {
+        "url": "https://gigazine.net/news/20261226-holiday-song-stuck-heads/",
+        "title": "なぜクリスマスソングは頭から離れなくなるのか",
+        "site": "gigazine.net"
+      }
+    },
+    {
+      "label": "「子どもと遊ぶテーブルホッケー」…",
+      "points": [
+        "GIGAZINE",
+        "gigazine.net"
+      ],
+      "lines": [
+        {
+          "say": "4件目。子どもと遊ぶテーブルホッケー をライブ実況するシステムを構築した猛者が登場。",
+          "show": "「子どもと遊ぶテーブルホッケー」をライブ実況するシステムを構築した猛者が登場"
+        },
+        {
+          "say": "起業家のサイモン・エドワードソン氏が、盤上に配置された人形を操作してパックを相手のゴールに入れる テーブルホッケー のライブ実況システムを構築しました。",
+          "show": "起業家のサイモン・エドワードソン氏が、盤上に配置された人形を操作してパックを相手のゴールに入れる「テーブルホッケー」のライブ実況システムを構築しました。"
+        }
+      ],
+      "url": "https://gigazine.net/news/20261225-live-commentator-kids-table-hockey/",
+      "link": {
+        "url": "https://gigazine.net/news/20261225-live-commentator-kids-table-hockey/",
+        "title": "「子どもと遊ぶテーブルホッケー」をライブ実況するシステムを構築した猛者が登場",
+        "site": "gigazine.net"
+      }
+    },
+    {
+      "label": "「嫁に仕事を辞めてほしいと思って…",
+      "points": [
+        "はてなブックマーク 総合",
+        "togetter.com"
+      ],
+      "lines": [
+        {
+          "say": "5件目。嫁に仕事を辞めてほしいと思っている 仕事に追われすぎて子供や家庭のことが後回しになっているのが理由だが、本人は将来や転職が不安で働きたいとのこと…どうすれば？。",
+          "show": "「嫁に仕事を辞めてほしいと思っている」仕事に追われすぎて子供や家庭のことが後回しになっているのが理由だが、本人は将来や転職が不安で働きたいとのこと…どうすれば？"
+        },
+        {
+          "say": "ホンダりらをX @hondalirawo 嫁に仕事を辞めてほしいと思っている。",
+          "show": "ホンダりらをX @hondalirawo 嫁に仕事を辞めてほしいと思っている。"
+        }
+      ],
+      "url": "https://togetter.com/li/2789347",
+      "link": {
+        "url": "https://togetter.com/li/2789347",
+        "title": "「嫁に仕事を辞めてほしいと思っている」仕事に追われすぎて子供や家庭のことが後回しになっているのが理由だが、本人は将来や転職が不安で働きたいとのこと…どうすれば？",
+        "site": "togetter.com"
+      }
+    },
+    {
+      "label": "フィンランドが撃墜した無人飛行物…",
+      "points": [
+        "はてなブックマーク 総合",
+        "www.cnn.co.jp"
+      ],
+      "lines": [
+        {
+          "say": "6件目。フィンランドが撃墜した無人飛行物体、ロシアの巡航ミサイルだった可能性 非常に高い。",
+          "show": "フィンランドが撃墜した無人飛行物体、ロシアの巡航ミサイルだった可能性「非常に高い」"
+        },
+        {
+          "say": "フィンランド空軍が 無人航空機 とみられる物体を迎撃した際、戦闘機から撮影された現場の様子＝23日/The Finnish Air Force/Reuters （CNN） フィンラ…",
+          "show": "フィンランド空軍が「無人航空機」とみられる物体を迎撃した際、戦闘機から撮影された現場の様子＝23日/The Finnish Air Force/Reuters （CNN） フィンラ…"
+        }
+      ],
+      "url": "https://www.cnn.co.jp/world/35257036.html",
+      "link": {
+        "url": "https://www.cnn.co.jp/world/35257036.html",
+        "title": "フィンランドが撃墜した無人飛行物体、ロシアの巡航ミサイルだった可能性「非常に高い」",
+        "site": "www.cnn.co.jp"
+      }
+    }
+  ],
+  "closing": [
+    {
+      "say": "以上、今朝のニュースでした。",
+      "show": "以上、今朝のニュースでした。"
+    }
+  ],
+  "lines_timed": [
+    {
+      "start": 0.0,
+      "end": 6.731,
+      "show": "おはようございます。12月26日の朝のニュースをお届けします。今日は6件の話題です。",
+      "part": "opening"
+    },
+    {
+      "start": 7.481,
+      "end": 9.625,
+      "show": "中田英寿",
+      "part": "news:0"
+    },
+    {
+      "start": 10.375,
+      "end": 11.932,
+      "show": "コーヒー",
+      "part": "news:1"
+    },
+    {
+      "start": 12.682,
+      "end": 16.938,
+      "show": "なぜクリスマスソングは頭から離れなくなるのか",
+      "part": "news:2"
+    },
+    {
+      "start": 17.288,
+      "end": 33.373,
+      "show": "「Santa Claus Is Coming to Town♪」と歌う曲や、「ジングルベル♪」と歌う曲など、冬になると決まってあちこちから「クリスマスソング」が聞こえてきます。",
+      "part": "news:2"
+    },
+    {
+      "start": 34.123,
+      "end": 40.609,
+      "show": "「子どもと遊ぶテーブルホッケー」をライブ実況するシステムを構築した猛者が登場",
+      "part": "news:3"
+    },
+    {
+      "start": 40.959,
+      "end": 52.287,
+      "show": "起業家のサイモン・エドワードソン氏が、盤上に配置された人形を操作してパックを相手のゴールに入れる「テーブルホッケー」のライブ実況システムを構築しました。",
+      "part": "news:3"
+    },
+    {
+      "start": 53.037,
+      "end": 66.21,
+      "show": "「嫁に仕事を辞めてほしいと思っている」仕事に追われすぎて子供や家庭のことが後回しになっているのが理由だが、本人は将来や転職が不安で働きたいとのこと…どうすれば？",
+      "part": "news:4"
+    },
+    {
+      "start": 66.56,
+      "end": 74.336,
+      "show": "ホンダりらをX @hondalirawo 嫁に仕事を辞めてほしいと思っている。",
+      "part": "news:4"
+    },
+    {
+      "start": 75.086,
+      "end": 82.67,
+      "show": "フィンランドが撃墜した無人飛行物体、ロシアの巡航ミサイルだった可能性「非常に高い」",
+      "part": "news:5"
+    },
+    {
+      "start": 83.02,
+      "end": 101.665,
+      "show": "フィンランド空軍が「無人航空機」とみられる物体を迎撃した際、戦闘機から撮影された現場の様子＝23日/The Finnish Air Force/Reuters （CNN） フィンラ…",
+      "part": "news:5"
+    },
+    {
+      "start": 102.565,
+      "end": 104.667,
+      "show": "以上、今朝のニュースでした。",
+      "part": "closing"
+    }
+  ],
+  "segments": [
+    {
+      "kind": "opening",
+      "index": -1,
+      "start": 0.0,
+      "end": 7.481
+    },
+    {
+      "kind": "news",
+      "index": 0,
+      "start": 7.481,
+      "end": 10.375
+    },
+    {
+      "kind": "news",
+      "index": 1,
+      "start": 10.375,
+      "end": 12.682
+    },
+    {
+      "kind": "news",
+      "index": 2,
+      "start": 12.682,
+      "end": 34.123
+    },
+    {
+      "kind": "news",
+      "index": 3,
+      "start": 34.123,
+      "end": 53.037
+    },
+    {
+      "kind": "news",
+      "index": 4,
+      "start": 53.037,
+      "end": 75.086
+    },
+    {
+      "kind": "news",
+      "index": 5,
+      "start": 75.086,
+      "end": 102.565
+    },
+    {
+      "kind": "closing",
+      "index": -1,
+      "start": 102.565,
+      "end": 104.667
+    }
+  ],
+  "seconds": 107.7,
+  "made_at": "2026-12-26T01:27:20.557936+00:00"
+}
