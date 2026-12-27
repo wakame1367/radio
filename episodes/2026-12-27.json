@@ -1,0 +1,275 @@
+{
+  "format": "radio/episode-1",
+  "date": "2026-12-27",
+  "title": "12月27日のネットニュース",
+  "opening": [
+    {
+      "say": "おはようございます。12月27日の朝のニュースをお届けします。今日は6件の話題です。",
+      "show": "おはようございます。12月27日の朝のニュースをお届けします。今日は6件の話題です。"
+    }
+  ],
+  "news": [
+    {
+      "label": "イーロン・マスク",
+      "points": [
+        "Google Trends JP",
+        "trends.google.com"
+      ],
+      "lines": [
+        {
+          "say": "1件目。イーロン・マスク。",
+          "show": "イーロン・マスク"
+        }
+      ],
+      "url": "https://trends.google.com/trending/rss?geo=JP",
+      "link": {
+        "url": "https://trends.google.com/trending/rss?geo=JP",
+        "title": "イーロン・マスク",
+        "site": "trends.google.com"
+      }
+    },
+    {
+      "label": "仮面ライダーディノザ",
+      "points": [
+        "Google Trends JP",
+        "trends.google.com"
+      ],
+      "lines": [
+        {
+          "say": "2件目。仮面ライダーディノザ。",
+          "show": "仮面ライダーディノザ"
+        }
+      ],
+      "url": "https://trends.google.com/trending/rss?geo=JP",
+      "link": {
+        "url": "https://trends.google.com/trending/rss?geo=JP",
+        "title": "仮面ライダーディノザ",
+        "site": "trends.google.com"
+      }
+    },
+    {
+      "label": "なぜクリスマスソングは頭から離れ…",
+      "points": [
+        "GIGAZINE",
+        "gigazine.net"
+      ],
+      "lines": [
+        {
+          "say": "3件目。なぜクリスマスソングは頭から離れなくなるのか。",
+          "show": "なぜクリスマスソングは頭から離れなくなるのか"
+        },
+        {
+          "say": "Santa Claus Is Coming to Town♪ と歌う曲や、 ジングルベル♪ と歌う曲など、冬になると決まってあちこちから クリスマスソング が聞こえてきます。",
+          "show": "「Santa Claus Is Coming to Town♪」と歌う曲や、「ジングルベル♪」と歌う曲など、冬になると決まってあちこちから「クリスマスソング」が聞こえてきます。"
+        }
+      ],
+      "url": "https://gigazine.net/news/20261226-holiday-song-stuck-heads/",
+      "link": {
+        "url": "https://gigazine.net/news/20261226-holiday-song-stuck-heads/",
+        "title": "なぜクリスマスソングは頭から離れなくなるのか",
+        "site": "gigazine.net"
+      }
+    },
+    {
+      "label": "ダークファクトリーを作るためのメ…",
+      "points": [
+        "Zenn",
+        "zenn.dev"
+      ],
+      "lines": [
+        {
+          "say": "4件目。ダークファクトリーを作るためのメンタルモデルと実装例。",
+          "show": "ダークファクトリーを作るためのメンタルモデルと実装例"
+        },
+        {
+          "say": "今年の後半戦はソフトウェアファクトリーという概念が流行りました。",
+          "show": "今年の後半戦はソフトウェアファクトリーという概念が流行りました。"
+        }
+      ],
+      "url": "https://zenn.dev/ito/articles/a1631a5b666a67",
+      "link": {
+        "url": "https://zenn.dev/ito/articles/a1631a5b666a67",
+        "title": "ダークファクトリーを作るためのメンタルモデルと実装例",
+        "site": "zenn.dev"
+      }
+    },
+    {
+      "label": "デザイナーとエンジニアは筋トレを…",
+      "points": [
+        "Zenn",
+        "zenn.dev"
+      ],
+      "lines": [
+        {
+          "say": "5件目。デザイナーとエンジニアは筋トレをしなさい。",
+          "show": "デザイナーとエンジニアは筋トレをしなさい"
+        },
+        {
+          "say": "デザイナーとエンジニアは、筋トレをしてください。",
+          "show": "デザイナーとエンジニアは、筋トレをしてください。"
+        }
+      ],
+      "url": "https://zenn.dev/appleworld/articles/53a1b755ef810c",
+      "link": {
+        "url": "https://zenn.dev/appleworld/articles/53a1b755ef810c",
+        "title": "デザイナーとエンジニアは筋トレをしなさい",
+        "site": "zenn.dev"
+      }
+    },
+    {
+      "label": "子どもがサンタクロースの正体を他…",
+      "points": [
+        "GIGAZINE",
+        "gigazine.net"
+      ],
+      "lines": [
+        {
+          "say": "6件目。子どもがサンタクロースの正体を他の子どもに話したらどうなるのか？。",
+          "show": "子どもがサンタクロースの正体を他の子どもに話したらどうなるのか？"
+        },
+        {
+          "say": "謎に包まれたサンタクロース、その姿を偶然見かけてしまった子どもは他の子どもにサンタクロースの情報を伝えてしまうかもしれず、あるいは何も知らない子どもが他の子どもからサンタクロースに…",
+          "show": "謎に包まれたサンタクロース、その姿を偶然見かけてしまった子どもは他の子どもにサンタクロースの情報を伝えてしまうかもしれず、あるいは何も知らない子どもが他の子どもからサンタクロースに…"
+        }
+      ],
+      "url": "https://gigazine.net/news/20261227-santa-claus-truth/",
+      "link": {
+        "url": "https://gigazine.net/news/20261227-santa-claus-truth/",
+        "title": "子どもがサンタクロースの正体を他の子どもに話したらどうなるのか？",
+        "site": "gigazine.net"
+      }
+    }
+  ],
+  "closing": [
+    {
+      "say": "以上、今朝のニュースでした。",
+      "show": "以上、今朝のニュースでした。"
+    }
+  ],
+  "lines_timed": [
+    {
+      "start": 0.0,
+      "end": 6.763,
+      "show": "おはようございます。12月27日の朝のニュースをお届けします。今日は6件の話題です。",
+      "part": "opening"
+    },
+    {
+      "start": 7.513,
+      "end": 9.625,
+      "show": "イーロン・マスク",
+      "part": "news:0"
+    },
+    {
+      "start": 10.375,
+      "end": 12.647,
+      "show": "仮面ライダーディノザ",
+      "part": "news:1"
+    },
+    {
+      "start": 13.397,
+      "end": 17.653,
+      "show": "なぜクリスマスソングは頭から離れなくなるのか",
+      "part": "news:2"
+    },
+    {
+      "start": 18.003,
+      "end": 34.088,
+      "show": "「Santa Claus Is Coming to Town♪」と歌う曲や、「ジングルベル♪」と歌う曲など、冬になると決まってあちこちから「クリスマスソング」が聞こえてきます。",
+      "part": "news:2"
+    },
+    {
+      "start": 34.838,
+      "end": 39.339,
+      "show": "ダークファクトリーを作るためのメンタルモデルと実装例",
+      "part": "news:3"
+    },
+    {
+      "start": 39.689,
+      "end": 43.988,
+      "show": "今年の後半戦はソフトウェアファクトリーという概念が流行りました。",
+      "part": "news:3"
+    },
+    {
+      "start": 44.738,
+      "end": 48.333,
+      "show": "デザイナーとエンジニアは筋トレをしなさい",
+      "part": "news:4"
+    },
+    {
+      "start": 48.683,
+      "end": 51.872,
+      "show": "デザイナーとエンジニアは、筋トレをしてください。",
+      "part": "news:4"
+    },
+    {
+      "start": 52.622,
+      "end": 57.87,
+      "show": "子どもがサンタクロースの正体を他の子どもに話したらどうなるのか？",
+      "part": "news:5"
+    },
+    {
+      "start": 58.22,
+      "end": 70.572,
+      "show": "謎に包まれたサンタクロース、その姿を偶然見かけてしまった子どもは他の子どもにサンタクロースの情報を伝えてしまうかもしれず、あるいは何も知らない子どもが他の子どもからサンタクロースに…",
+      "part": "news:5"
+    },
+    {
+      "start": 71.472,
+      "end": 73.573,
+      "show": "以上、今朝のニュースでした。",
+      "part": "closing"
+    }
+  ],
+  "segments": [
+    {
+      "kind": "opening",
+      "index": -1,
+      "start": 0.0,
+      "end": 7.513
+    },
+    {
+      "kind": "news",
+      "index": 0,
+      "start": 7.513,
+      "end": 10.375
+    },
+    {
+      "kind": "news",
+      "index": 1,
+      "start": 10.375,
+      "end": 13.397
+    },
+    {
+      "kind": "news",
+      "index": 2,
+      "start": 13.397,
+      "end": 34.838
+    },
+    {
+      "kind": "news",
+      "index": 3,
+      "start": 34.838,
+      "end": 44.738
+    },
+    {
+      "kind": "news",
+      "index": 4,
+      "start": 44.738,
+      "end": 52.622
+    },
+    {
+      "kind": "news",
+      "index": 5,
+      "start": 52.622,
+      "end": 71.472
+    },
+    {
+      "kind": "closing",
+      "index": -1,
+      "start": 71.472,
+      "end": 73.573
+    }
+  ],
+  "seconds": 76.6,
+  "made_at": "2026-12-27T00:58:52.737511+00:00"
+}
