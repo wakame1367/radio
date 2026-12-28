@@ -1,0 +1,275 @@
+{
+  "format": "radio/episode-1",
+  "date": "2026-12-28",
+  "title": "12月28日のネットニュース",
+  "opening": [
+    {
+      "say": "おはようございます。12月28日の朝のニュースをお届けします。今日は6件の話題です。",
+      "show": "おはようございます。12月28日の朝のニュースをお届けします。今日は6件の話題です。"
+    }
+  ],
+  "news": [
+    {
+      "label": "世帯",
+      "points": [
+        "Google Trends JP",
+        "trends.google.com"
+      ],
+      "lines": [
+        {
+          "say": "1件目。世帯。",
+          "show": "世帯"
+        }
+      ],
+      "url": "https://trends.google.com/trending/rss?geo=JP",
+      "link": {
+        "url": "https://trends.google.com/trending/rss?geo=JP",
+        "title": "世帯",
+        "site": "trends.google.com"
+      }
+    },
+    {
+      "label": "ペロブスカイト太陽電池",
+      "points": [
+        "Google Trends JP",
+        "trends.google.com"
+      ],
+      "lines": [
+        {
+          "say": "2件目。ペロブスカイト太陽電池。",
+          "show": "ペロブスカイト太陽電池"
+        }
+      ],
+      "url": "https://trends.google.com/trending/rss?geo=JP",
+      "link": {
+        "url": "https://trends.google.com/trending/rss?geo=JP",
+        "title": "ペロブスカイト太陽電池",
+        "site": "trends.google.com"
+      }
+    },
+    {
+      "label": "パスキーだから安全だとは思うなよ",
+      "points": [
+        "Zenn",
+        "zenn.dev"
+      ],
+      "lines": [
+        {
+          "say": "3件目。パスキーだから安全だとは思うなよ。",
+          "show": "パスキーだから安全だとは思うなよ"
+        },
+        {
+          "say": "この記事は、2026/12/27時点で調査した情報に基づき作成しています。",
+          "show": "この記事は、2026/12/27時点で調査した情報に基づき作成しています。"
+        }
+      ],
+      "url": "https://zenn.dev/ncdc/articles/ba2ef5c7d6edbf",
+      "link": {
+        "url": "https://zenn.dev/ncdc/articles/ba2ef5c7d6edbf",
+        "title": "パスキーだから安全だとは思うなよ",
+        "site": "zenn.dev"
+      }
+    },
+    {
+      "label": "ダークファクトリーを作るためのメ…",
+      "points": [
+        "Zenn",
+        "zenn.dev"
+      ],
+      "lines": [
+        {
+          "say": "4件目。ダークファクトリーを作るためのメンタルモデルと実装例。",
+          "show": "ダークファクトリーを作るためのメンタルモデルと実装例"
+        },
+        {
+          "say": "今年の後半戦はソフトウェアファクトリーという概念が流行りました。",
+          "show": "今年の後半戦はソフトウェアファクトリーという概念が流行りました。"
+        }
+      ],
+      "url": "https://zenn.dev/ito/articles/a1631a5b666a67",
+      "link": {
+        "url": "https://zenn.dev/ito/articles/a1631a5b666a67",
+        "title": "ダークファクトリーを作るためのメンタルモデルと実装例",
+        "site": "zenn.dev"
+      }
+    },
+    {
+      "label": "インフルエンサーに冬の時代が到来…",
+      "points": [
+        "GIGAZINE",
+        "gigazine.net"
+      ],
+      "lines": [
+        {
+          "say": "5件目。インフルエンサーに冬の時代が到来、提携件数が2倍になっても収入は半分になるというケースも。",
+          "show": "インフルエンサーに冬の時代が到来、提携件数が2倍になっても収入は半分になるというケースも"
+        },
+        {
+          "say": "InstagramやTikTokの流行で広く知られるようになったインフルエンサーという職業に、冬の時代が到来していると報じられました。",
+          "show": "InstagramやTikTokの流行で広く知られるようになったインフルエンサーという職業に、冬の時代が到来していると報じられました。"
+        }
+      ],
+      "url": "https://gigazine.net/news/20261227-tough-time-influencers/",
+      "link": {
+        "url": "https://gigazine.net/news/20261227-tough-time-influencers/",
+        "title": "インフルエンサーに冬の時代が到来、提携件数が2倍になっても収入は半分になるというケースも",
+        "site": "gigazine.net"
+      }
+    },
+    {
+      "label": "拭くだけでメガネがくもらない「幸…",
+      "points": [
+        "GIGAZINE",
+        "gigazine.net"
+      ],
+      "lines": [
+        {
+          "say": "6件目。拭くだけでメガネがくもらない 幸せなくもらないメガネふき の効果を検証してみた。",
+          "show": "拭くだけでメガネがくもらない「幸せなくもらないメガネふき」の効果を検証してみた"
+        },
+        {
+          "say": "幸せなくもらないメガネふき はメガネを拭くだけでくもり止め効果を付与できる便利グッズです。",
+          "show": "「幸せなくもらないメガネふき」はメガネを拭くだけでくもり止め効果を付与できる便利グッズです。"
+        }
+      ],
+      "url": "https://gigazine.net/news/20261227-shiawase-glasses-cross/",
+      "link": {
+        "url": "https://gigazine.net/news/20261227-shiawase-glasses-cross/",
+        "title": "拭くだけでメガネがくもらない「幸せなくもらないメガネふき」の効果を検証してみた",
+        "site": "gigazine.net"
+      }
+    }
+  ],
+  "closing": [
+    {
+      "say": "以上、今朝のニュースでした。",
+      "show": "以上、今朝のニュースでした。"
+    }
+  ],
+  "lines_timed": [
+    {
+      "start": 0.0,
+      "end": 6.773,
+      "show": "おはようございます。12月28日の朝のニュースをお届けします。今日は6件の話題です。",
+      "part": "opening"
+    },
+    {
+      "start": 7.523,
+      "end": 9.134,
+      "show": "世帯",
+      "part": "news:0"
+    },
+    {
+      "start": 9.884,
+      "end": 12.668,
+      "show": "ペロブスカイト太陽電池",
+      "part": "news:1"
+    },
+    {
+      "start": 13.418,
+      "end": 16.799,
+      "show": "パスキーだから安全だとは思うなよ",
+      "part": "news:2"
+    },
+    {
+      "start": 17.149,
+      "end": 24.275,
+      "show": "この記事は、2026/12/27時点で調査した情報に基づき作成しています。",
+      "part": "news:2"
+    },
+    {
+      "start": 25.025,
+      "end": 29.526,
+      "show": "ダークファクトリーを作るためのメンタルモデルと実装例",
+      "part": "news:3"
+    },
+    {
+      "start": 29.876,
+      "end": 34.175,
+      "show": "今年の後半戦はソフトウェアファクトリーという概念が流行りました。",
+      "part": "news:3"
+    },
+    {
+      "start": 34.925,
+      "end": 43.138,
+      "show": "インフルエンサーに冬の時代が到来、提携件数が2倍になっても収入は半分になるというケースも",
+      "part": "news:4"
+    },
+    {
+      "start": 43.488,
+      "end": 53.088,
+      "show": "InstagramやTikTokの流行で広く知られるようになったインフルエンサーという職業に、冬の時代が到来していると報じられました。",
+      "part": "news:4"
+    },
+    {
+      "start": 53.838,
+      "end": 60.739,
+      "show": "拭くだけでメガネがくもらない「幸せなくもらないメガネふき」の効果を検証してみた",
+      "part": "news:5"
+    },
+    {
+      "start": 61.089,
+      "end": 67.308,
+      "show": "「幸せなくもらないメガネふき」はメガネを拭くだけでくもり止め効果を付与できる便利グッズです。",
+      "part": "news:5"
+    },
+    {
+      "start": 68.208,
+      "end": 70.309,
+      "show": "以上、今朝のニュースでした。",
+      "part": "closing"
+    }
+  ],
+  "segments": [
+    {
+      "kind": "opening",
+      "index": -1,
+      "start": 0.0,
+      "end": 7.523
+    },
+    {
+      "kind": "news",
+      "index": 0,
+      "start": 7.523,
+      "end": 9.884
+    },
+    {
+      "kind": "news",
+      "index": 1,
+      "start": 9.884,
+      "end": 13.418
+    },
+    {
+      "kind": "news",
+      "index": 2,
+      "start": 13.418,
+      "end": 25.025
+    },
+    {
+      "kind": "news",
+      "index": 3,
+      "start": 25.025,
+      "end": 34.925
+    },
+    {
+      "kind": "news",
+      "index": 4,
+      "start": 34.925,
+      "end": 53.838
+    },
+    {
+      "kind": "news",
+      "index": 5,
+      "start": 53.838,
+      "end": 68.208
+    },
+    {
+      "kind": "closing",
+      "index": -1,
+      "start": 68.208,
+      "end": 70.309
+    }
+  ],
+  "seconds": 73.3,
+  "made_at": "2026-12-28T01:26:58.227898+00:00"
+}
