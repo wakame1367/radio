@@ -1,0 +1,275 @@
+{
+  "format": "radio/episode-1",
+  "date": "2026-12-30",
+  "title": "12月30日のネットニュース",
+  "opening": [
+    {
+      "say": "おはようございます。12月30日の朝のニュースをお届けします。今日は6件の話題です。",
+      "show": "おはようございます。12月30日の朝のニュースをお届けします。今日は6件の話題です。"
+    }
+  ],
+  "news": [
+    {
+      "label": "習近平",
+      "points": [
+        "Google Trends JP",
+        "trends.google.com"
+      ],
+      "lines": [
+        {
+          "say": "1件目。習近平。",
+          "show": "習近平"
+        }
+      ],
+      "url": "https://trends.google.com/trending/rss?geo=JP",
+      "link": {
+        "url": "https://trends.google.com/trending/rss?geo=JP",
+        "title": "習近平",
+        "site": "trends.google.com"
+      }
+    },
+    {
+      "label": "アメリカ横断ウルトラクイズ",
+      "points": [
+        "Google Trends JP",
+        "trends.google.com"
+      ],
+      "lines": [
+        {
+          "say": "2件目。アメリカ横断ウルトラクイズ。",
+          "show": "アメリカ横断ウルトラクイズ"
+        }
+      ],
+      "url": "https://trends.google.com/trending/rss?geo=JP",
+      "link": {
+        "url": "https://trends.google.com/trending/rss?geo=JP",
+        "title": "アメリカ横断ウルトラクイズ",
+        "site": "trends.google.com"
+      }
+    },
+    {
+      "label": "スペック表だけではわからない、オ…",
+      "points": [
+        "はてなブックマーク 総合",
+        "www.dtmstation.com"
+      ],
+      "lines": [
+        {
+          "say": "3件目。スペック表だけではわからない、オーディオインターフェイス選びの新常識。",
+          "show": "スペック表だけではわからない、オーディオインターフェイス選びの新常識"
+        },
+        {
+          "say": "DTMを始めるとき、最初に手に入れる機材の代表がオーディオインターフェイスです。",
+          "show": "DTMを始めるとき、最初に手に入れる機材の代表がオーディオインターフェイスです。"
+        }
+      ],
+      "url": "https://www.dtmstation.com/archives/82957.html",
+      "link": {
+        "url": "https://www.dtmstation.com/archives/82957.html",
+        "title": "スペック表だけではわからない、オーディオインターフェイス選びの新常識",
+        "site": "www.dtmstation.com"
+      }
+    },
+    {
+      "label": "「人間の従業員がいない店舗」での…",
+      "points": [
+        "GIGAZINE",
+        "gigazine.net"
+      ],
+      "lines": [
+        {
+          "say": "4件目。人間の従業員がいない店舗 での買い物が他人を助けたり寄付したりする意欲を低下させる可能性。",
+          "show": "「人間の従業員がいない店舗」での買い物が他人を助けたり寄付したりする意欲を低下させる可能性"
+        },
+        {
+          "say": "近年では店舗運営にAIや自動化システムを活用するケースが増えており、ほぼ完全に人間の従業員が排除されている店舗も存在します。",
+          "show": "近年では店舗運営にAIや自動化システムを活用するケースが増えており、ほぼ完全に人間の従業員が排除されている店舗も存在します。"
+        }
+      ],
+      "url": "https://gigazine.net/news/20261229-hidden-social-cost-cashierless-stores/",
+      "link": {
+        "url": "https://gigazine.net/news/20261229-hidden-social-cost-cashierless-stores/",
+        "title": "「人間の従業員がいない店舗」での買い物が他人を助けたり寄付したりする意欲を低下させる可能性",
+        "site": "gigazine.net"
+      }
+    },
+    {
+      "label": "AIに写真を見せるだけで患者の死…",
+      "points": [
+        "GIGAZINE",
+        "gigazine.net"
+      ],
+      "lines": [
+        {
+          "say": "5件目。AIに写真を見せるだけで患者の死亡リスクを予測できるとの研究結果。",
+          "show": "AIに写真を見せるだけで患者の死亡リスクを予測できるとの研究結果"
+        },
+        {
+          "say": "ベテランの医師は患者を見ただけで直感から重症かどうか判断できることがあるそうです。",
+          "show": "ベテランの医師は患者を見ただけで直感から重症かどうか判断できることがあるそうです。"
+        }
+      ],
+      "url": "https://gigazine.net/news/20261230-ai-predict-risk-of-death/",
+      "link": {
+        "url": "https://gigazine.net/news/20261230-ai-predict-risk-of-death/",
+        "title": "AIに写真を見せるだけで患者の死亡リスクを予測できるとの研究結果",
+        "site": "gigazine.net"
+      }
+    },
+    {
+      "label": "生成AIが発展した現在に5年前の…",
+      "points": [
+        "Zenn",
+        "zenn.dev"
+      ],
+      "lines": [
+        {
+          "say": "6件目。生成AIが発展した現在に5年前の自分がタイムスリップしたときに教えたいこと。",
+          "show": "生成AIが発展した現在に5年前の自分がタイムスリップしたときに教えたいこと"
+        },
+        {
+          "say": "やあやあ、まさか5年もタイムスリップしちゃうとは驚きますね。",
+          "show": "やあやあ、まさか5年もタイムスリップしちゃうとは驚きますね。"
+        }
+      ],
+      "url": "https://zenn.dev/izm/articles/c3be71d879f65e",
+      "link": {
+        "url": "https://zenn.dev/izm/articles/c3be71d879f65e",
+        "title": "生成AIが発展した現在に5年前の自分がタイムスリップしたときに教えたいこと",
+        "site": "zenn.dev"
+      }
+    }
+  ],
+  "closing": [
+    {
+      "say": "以上、今朝のニュースでした。",
+      "show": "以上、今朝のニュースでした。"
+    }
+  ],
+  "lines_timed": [
+    {
+      "start": 0.0,
+      "end": 6.592,
+      "show": "おはようございます。12月30日の朝のニュースをお届けします。今日は6件の話題です。",
+      "part": "opening"
+    },
+    {
+      "start": 7.342,
+      "end": 9.379,
+      "show": "習近平",
+      "part": "news:0"
+    },
+    {
+      "start": 10.129,
+      "end": 12.849,
+      "show": "アメリカ横断ウルトラクイズ",
+      "part": "news:1"
+    },
+    {
+      "start": 13.599,
+      "end": 19.434,
+      "show": "スペック表だけではわからない、オーディオインターフェイス選びの新常識",
+      "part": "news:2"
+    },
+    {
+      "start": 19.784,
+      "end": 25.576,
+      "show": "DTMを始めるとき、最初に手に入れる機材の代表がオーディオインターフェイスです。",
+      "part": "news:2"
+    },
+    {
+      "start": 26.326,
+      "end": 34.582,
+      "show": "「人間の従業員がいない店舗」での買い物が他人を助けたり寄付したりする意欲を低下させる可能性",
+      "part": "news:3"
+    },
+    {
+      "start": 34.932,
+      "end": 45.012,
+      "show": "近年では店舗運営にAIや自動化システムを活用するケースが増えており、ほぼ完全に人間の従業員が排除されている店舗も存在します。",
+      "part": "news:3"
+    },
+    {
+      "start": 45.762,
+      "end": 51.821,
+      "show": "AIに写真を見せるだけで患者の死亡リスクを予測できるとの研究結果",
+      "part": "news:4"
+    },
+    {
+      "start": 52.171,
+      "end": 57.76,
+      "show": "ベテランの医師は患者を見ただけで直感から重症かどうか判断できることがあるそうです。",
+      "part": "news:4"
+    },
+    {
+      "start": 58.51,
+      "end": 65.507,
+      "show": "生成AIが発展した現在に5年前の自分がタイムスリップしたときに教えたいこと",
+      "part": "news:5"
+    },
+    {
+      "start": 65.857,
+      "end": 69.985,
+      "show": "やあやあ、まさか5年もタイムスリップしちゃうとは驚きますね。",
+      "part": "news:5"
+    },
+    {
+      "start": 70.885,
+      "end": 72.987,
+      "show": "以上、今朝のニュースでした。",
+      "part": "closing"
+    }
+  ],
+  "segments": [
+    {
+      "kind": "opening",
+      "index": -1,
+      "start": 0.0,
+      "end": 7.342
+    },
+    {
+      "kind": "news",
+      "index": 0,
+      "start": 7.342,
+      "end": 10.129
+    },
+    {
+      "kind": "news",
+      "index": 1,
+      "start": 10.129,
+      "end": 13.599
+    },
+    {
+      "kind": "news",
+      "index": 2,
+      "start": 13.599,
+      "end": 26.326
+    },
+    {
+      "kind": "news",
+      "index": 3,
+      "start": 26.326,
+      "end": 45.762
+    },
+    {
+      "kind": "news",
+      "index": 4,
+      "start": 45.762,
+      "end": 58.51
+    },
+    {
+      "kind": "news",
+      "index": 5,
+      "start": 58.51,
+      "end": 70.885
+    },
+    {
+      "kind": "closing",
+      "index": -1,
+      "start": 70.885,
+      "end": 72.987
+    }
+  ],
+  "seconds": 76.0,
+  "made_at": "2026-12-30T02:01:00.448350+00:00"
+}
