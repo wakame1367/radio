@@ -1,0 +1,275 @@
+{
+  "format": "radio/episode-1",
+  "date": "2026-12-31",
+  "title": "12月31日のネットニュース",
+  "opening": [
+    {
+      "say": "おはようございます。12月31日の朝のニュースをお届けします。今日は6件の話題です。",
+      "show": "おはようございます。12月31日の朝のニュースをお届けします。今日は6件の話題です。"
+    }
+  ],
+  "news": [
+    {
+      "label": "アンメット",
+      "points": [
+        "Google Trends JP",
+        "trends.google.com"
+      ],
+      "lines": [
+        {
+          "say": "1件目。アンメット。",
+          "show": "アンメット"
+        }
+      ],
+      "url": "https://trends.google.com/trending/rss?geo=JP",
+      "link": {
+        "url": "https://trends.google.com/trending/rss?geo=JP",
+        "title": "アンメット",
+        "site": "trends.google.com"
+      }
+    },
+    {
+      "label": "ツッコミスター",
+      "points": [
+        "Google Trends JP",
+        "trends.google.com"
+      ],
+      "lines": [
+        {
+          "say": "2件目。ツッコミスター。",
+          "show": "ツッコミスター"
+        }
+      ],
+      "url": "https://trends.google.com/trending/rss?geo=JP",
+      "link": {
+        "url": "https://trends.google.com/trending/rss?geo=JP",
+        "title": "ツッコミスター",
+        "site": "trends.google.com"
+      }
+    },
+    {
+      "label": "ウォーキングを一度にまとめて行う…",
+      "points": [
+        "GIGAZINE",
+        "gigazine.net"
+      ],
+      "lines": [
+        {
+          "say": "3件目。ウォーキングを一度にまとめて行う場合と細かく分割する場合で血糖値への影響が変わる。",
+          "show": "ウォーキングを一度にまとめて行う場合と細かく分割する場合で血糖値への影響が変わる"
+        },
+        {
+          "say": "ウォーキングなどの適度な運動は、血糖値を調節するのに役立つことが示されています。",
+          "show": "ウォーキングなどの適度な運動は、血糖値を調節するのに役立つことが示されています。"
+        }
+      ],
+      "url": "https://gigazine.net/news/20261230-several-short-walks-blood-sugar/",
+      "link": {
+        "url": "https://gigazine.net/news/20261230-several-short-walks-blood-sugar/",
+        "title": "ウォーキングを一度にまとめて行う場合と細かく分割する場合で血糖値への影響が変わる",
+        "site": "gigazine.net"
+      }
+    },
+    {
+      "label": "振る舞いを保証するテストツールの…",
+      "points": [
+        "Zenn",
+        "zenn.dev"
+      ],
+      "lines": [
+        {
+          "say": "4件目。振る舞いを保証するテストツールの比較。",
+          "show": "振る舞いを保証するテストツールの比較"
+        },
+        {
+          "say": "こんにちは。",
+          "show": "こんにちは。"
+        }
+      ],
+      "url": "https://zenn.dev/muit_techblog/articles/82dab5bd68875c",
+      "link": {
+        "url": "https://zenn.dev/muit_techblog/articles/82dab5bd68875c",
+        "title": "振る舞いを保証するテストツールの比較",
+        "site": "zenn.dev"
+      }
+    },
+    {
+      "label": "ワンタイムパスワードはフィッシン…",
+      "points": [
+        "Zenn",
+        "zenn.dev"
+      ],
+      "lines": [
+        {
+          "say": "5件目。ワンタイムパスワードはフィッシングを防げないのに、パスキーはなぜ防げるのか。",
+          "show": "ワンタイムパスワードはフィッシングを防げないのに、パスキーはなぜ防げるのか"
+        },
+        {
+          "say": "この記事は毎週必ず記事がでるテックブログ Loglass Tech Blog Sprint の176週目の記事です！",
+          "show": "この記事は毎週必ず記事がでるテックブログ Loglass Tech Blog Sprint の176週目の記事です！"
+        }
+      ],
+      "url": "https://zenn.dev/loglass/articles/acbc2877bf6d42",
+      "link": {
+        "url": "https://zenn.dev/loglass/articles/acbc2877bf6d42",
+        "title": "ワンタイムパスワードはフィッシングを防げないのに、パスキーはなぜ防げるのか",
+        "site": "zenn.dev"
+      }
+    },
+    {
+      "label": "結婚前から年末年始を義実家で過ご…",
+      "points": [
+        "はてなブックマーク 総合",
+        "togetter.com"
+      ],
+      "lines": [
+        {
+          "say": "6件目。結婚前から年末年始を義実家で過ごすのが恒例だったが、義兄の結婚相手から 分家は大晦日と元日は実家の敷居をまたいではいけない とめっちゃ怒られて以来行ってない。",
+          "show": "結婚前から年末年始を義実家で過ごすのが恒例だったが、義兄の結婚相手から「分家は大晦日と元日は実家の敷居をまたいではいけない」とめっちゃ怒られて以来行ってない"
+        },
+        {
+          "say": "🍮メルシー @riepocoapoco 夫とは学生の時から付き合ってたので結婚する前から、大晦日〜お正月義実家に入り浸ってみんなでダラダラ麻雀やらゲームするのが恒例だった 数年後義…",
+          "show": "🍮メルシー @riepocoapoco 夫とは学生の時から付き合ってたので結婚する前から、大晦日〜お正月義実家に入り浸ってみんなでダラダラ麻雀やらゲームするのが恒例だった 数年後義…"
+        }
+      ],
+      "url": "https://togetter.com/li/2792381",
+      "link": {
+        "url": "https://togetter.com/li/2792381",
+        "title": "結婚前から年末年始を義実家で過ごすのが恒例だったが、義兄の結婚相手から「分家は大晦日と元日は実家の敷居をまたいではいけない」とめっちゃ怒られて以来行ってない",
+        "site": "togetter.com"
+      }
+    }
+  ],
+  "closing": [
+    {
+      "say": "以上、今朝のニュースでした。",
+      "show": "以上、今朝のニュースでした。"
+    }
+  ],
+  "lines_timed": [
+    {
+      "start": 0.0,
+      "end": 6.848,
+      "show": "おはようございます。12月31日の朝のニュースをお届けします。今日は6件の話題です。",
+      "part": "opening"
+    },
+    {
+      "start": 7.598,
+      "end": 9.39,
+      "show": "アンメット",
+      "part": "news:0"
+    },
+    {
+      "start": 10.14,
+      "end": 12.049,
+      "show": "ツッコミスター",
+      "part": "news:1"
+    },
+    {
+      "start": 12.799,
+      "end": 19.957,
+      "show": "ウォーキングを一度にまとめて行う場合と細かく分割する場合で血糖値への影響が変わる",
+      "part": "news:2"
+    },
+    {
+      "start": 20.307,
+      "end": 26.216,
+      "show": "ウォーキングなどの適度な運動は、血糖値を調節するのに役立つことが示されています。",
+      "part": "news:2"
+    },
+    {
+      "start": 26.966,
+      "end": 30.55,
+      "show": "振る舞いを保証するテストツールの比較",
+      "part": "news:3"
+    },
+    {
+      "start": 30.9,
+      "end": 31.817,
+      "show": "こんにちは。",
+      "part": "news:3"
+    },
+    {
+      "start": 32.567,
+      "end": 38.669,
+      "show": "ワンタイムパスワードはフィッシングを防げないのに、パスキーはなぜ防げるのか",
+      "part": "news:4"
+    },
+    {
+      "start": 39.019,
+      "end": 49.931,
+      "show": "この記事は毎週必ず記事がでるテックブログ Loglass Tech Blog Sprint の176週目の記事です！",
+      "part": "news:4"
+    },
+    {
+      "start": 50.681,
+      "end": 63.79,
+      "show": "結婚前から年末年始を義実家で過ごすのが恒例だったが、義兄の結婚相手から「分家は大晦日と元日は実家の敷居をまたいではいけない」とめっちゃ怒られて以来行ってない",
+      "part": "news:5"
+    },
+    {
+      "start": 64.14,
+      "end": 80.044,
+      "show": "🍮メルシー @riepocoapoco 夫とは学生の時から付き合ってたので結婚する前から、大晦日〜お正月義実家に入り浸ってみんなでダラダラ麻雀やらゲームするのが恒例だった 数年後義…",
+      "part": "news:5"
+    },
+    {
+      "start": 80.944,
+      "end": 83.045,
+      "show": "以上、今朝のニュースでした。",
+      "part": "closing"
+    }
+  ],
+  "segments": [
+    {
+      "kind": "opening",
+      "index": -1,
+      "start": 0.0,
+      "end": 7.598
+    },
+    {
+      "kind": "news",
+      "index": 0,
+      "start": 7.598,
+      "end": 10.14
+    },
+    {
+      "kind": "news",
+      "index": 1,
+      "start": 10.14,
+      "end": 12.799
+    },
+    {
+      "kind": "news",
+      "index": 2,
+      "start": 12.799,
+      "end": 26.966
+    },
+    {
+      "kind": "news",
+      "index": 3,
+      "start": 26.966,
+      "end": 32.567
+    },
+    {
+      "kind": "news",
+      "index": 4,
+      "start": 32.567,
+      "end": 50.681
+    },
+    {
+      "kind": "news",
+      "index": 5,
+      "start": 50.681,
+      "end": 80.944
+    },
+    {
+      "kind": "closing",
+      "index": -1,
+      "start": 80.944,
+      "end": 83.045
+    }
+  ],
+  "seconds": 86.0,
+  "made_at": "2026-12-31T01:49:14.412136+00:00"
+}
