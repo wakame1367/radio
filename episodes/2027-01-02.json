@@ -1,0 +1,275 @@
+{
+  "format": "radio/episode-1",
+  "date": "2027-01-02",
+  "title": "01月02日のネットニュース",
+  "opening": [
+    {
+      "say": "おはようございます。1月2日の朝のニュースをお届けします。今日は6件の話題です。",
+      "show": "おはようございます。1月2日の朝のニュースをお届けします。今日は6件の話題です。"
+    }
+  ],
+  "news": [
+    {
+      "label": "コードベースが唯一の正なら関数型…",
+      "points": [
+        "はてなブックマーク IT",
+        "zenn.dev"
+      ],
+      "lines": [
+        {
+          "say": "1件目。コードベースが唯一の正なら関数型ドメインモデリングを採用したい。",
+          "show": "コードベースが唯一の正なら関数型ドメインモデリングを採用したい"
+        },
+        {
+          "say": "この関数型ドメインモデリングを教わって約 2 年 いろんなプロジェクトで採用したけど、今の AI 駆動の時代でさらに良いというか流れが来ているなと感じている 1 年半前くらいに社内…",
+          "show": "この関数型ドメインモデリングを教わって約 2 年 いろんなプロジェクトで採用したけど、今の AI 駆動の時代でさらに良いというか流れが来ているなと感じている 1 年半前くらいに社内…"
+        }
+      ],
+      "url": "https://zenn.dev/polyco/articles/cd1c9f6991aa7d",
+      "link": {
+        "url": "https://zenn.dev/polyco/articles/cd1c9f6991aa7d",
+        "title": "コードベースが唯一の正なら関数型ドメインモデリングを採用したい",
+        "site": "zenn.dev"
+      }
+    },
+    {
+      "label": "新年一般参賀",
+      "points": [
+        "Google Trends JP",
+        "trends.google.com"
+      ],
+      "lines": [
+        {
+          "say": "2件目。新年一般参賀。",
+          "show": "新年一般参賀"
+        }
+      ],
+      "url": "https://trends.google.com/trending/rss?geo=JP",
+      "link": {
+        "url": "https://trends.google.com/trending/rss?geo=JP",
+        "title": "新年一般参賀",
+        "site": "trends.google.com"
+      }
+    },
+    {
+      "label": "彦摩呂",
+      "points": [
+        "Google Trends JP",
+        "trends.google.com"
+      ],
+      "lines": [
+        {
+          "say": "3件目。彦摩呂。",
+          "show": "彦摩呂"
+        }
+      ],
+      "url": "https://trends.google.com/trending/rss?geo=JP",
+      "link": {
+        "url": "https://trends.google.com/trending/rss?geo=JP",
+        "title": "彦摩呂",
+        "site": "trends.google.com"
+      }
+    },
+    {
+      "label": "世界石投げ選手権大会での不正行為…",
+      "points": [
+        "GIGAZINE",
+        "gigazine.net"
+      ],
+      "lines": [
+        {
+          "say": "4件目。世界石投げ選手権大会での不正行為スキャンダル。",
+          "show": "世界石投げ選手権大会での不正行為スキャンダル"
+        },
+        {
+          "say": "スコットランド西部のイースデール島で開催される世界ストーンスキミング選手権はユニークな競技として知られていますが、近年発生した不正疑惑でも注目を集めています。",
+          "show": "スコットランド西部のイースデール島で開催される世界ストーンスキミング選手権はユニークな競技として知られていますが、近年発生した不正疑惑でも注目を集めています。"
+        }
+      ],
+      "url": "https://gigazine.net/news/20270101-stone-skimming-cheating-scandal/",
+      "link": {
+        "url": "https://gigazine.net/news/20270101-stone-skimming-cheating-scandal/",
+        "title": "世界石投げ選手権大会での不正行為スキャンダル",
+        "site": "gigazine.net"
+      }
+    },
+    {
+      "label": "宝くじに当せんしたら何にお金を使…",
+      "points": [
+        "GIGAZINE",
+        "gigazine.net"
+      ],
+      "lines": [
+        {
+          "say": "5件目。宝くじに当せんしたら何にお金を使うのか？所得によって異なる当せん金の使い道が研究によって明らかに。",
+          "show": "宝くじに当せんしたら何にお金を使うのか？所得によって異なる当せん金の使い道が研究によって明らかに"
+        },
+        {
+          "say": "年末ジャンボ宝くじの当せん番号が発表され、 もし高額当選したら何にお金を使おうか と夢をふくらませていた人もいるはず。",
+          "show": "年末ジャンボ宝くじの当せん番号が発表され、「もし高額当選したら何にお金を使おうか」と夢をふくらませていた人もいるはず。"
+        }
+      ],
+      "url": "https://gigazine.net/news/20270101-how-lottery-winners-spend-save-and-work/",
+      "link": {
+        "url": "https://gigazine.net/news/20270101-how-lottery-winners-spend-save-and-work/",
+        "title": "宝くじに当せんしたら何にお金を使うのか？所得によって異なる当せん金の使い道が研究によって明らかに",
+        "site": "gigazine.net"
+      }
+    },
+    {
+      "label": "詳解 筑波大学学園祭を支えた生配…",
+      "points": [
+        "Zenn",
+        "zenn.dev"
+      ],
+      "lines": [
+        {
+          "say": "6件目。詳解 筑波大学学園祭を支えた生配信インフラの全貌。",
+          "show": "詳解 筑波大学学園祭を支えた生配信インフラの全貌"
+        },
+        {
+          "say": "この記事はjsys･kosen-2 Advent Calendarの13日目です。",
+          "show": "この記事はjsys･kosen-2 Advent Calendarの13日目です。"
+        }
+      ],
+      "url": "https://zenn.dev/sohosai/articles/9701b483ebd0e0",
+      "link": {
+        "url": "https://zenn.dev/sohosai/articles/9701b483ebd0e0",
+        "title": "詳解 筑波大学学園祭を支えた生配信インフラの全貌",
+        "site": "zenn.dev"
+      }
+    }
+  ],
+  "closing": [
+    {
+      "say": "以上、今朝のニュースでした。",
+      "show": "以上、今朝のニュースでした。"
+    }
+  ],
+  "lines_timed": [
+    {
+      "start": 0.0,
+      "end": 6.08,
+      "show": "おはようございます。1月2日の朝のニュースをお届けします。今日は6件の話題です。",
+      "part": "opening"
+    },
+    {
+      "start": 6.83,
+      "end": 12.569,
+      "show": "コードベースが唯一の正なら関数型ドメインモデリングを採用したい",
+      "part": "news:0"
+    },
+    {
+      "start": 12.919,
+      "end": 28.545,
+      "show": "この関数型ドメインモデリングを教わって約 2 年 いろんなプロジェクトで採用したけど、今の AI 駆動の時代でさらに良いというか流れが来ているなと感じている 1 年半前くらいに社内…",
+      "part": "news:0"
+    },
+    {
+      "start": 29.295,
+      "end": 31.599,
+      "show": "新年一般参賀",
+      "part": "news:1"
+    },
+    {
+      "start": 32.349,
+      "end": 34.163,
+      "show": "彦摩呂",
+      "part": "news:2"
+    },
+    {
+      "start": 34.913,
+      "end": 39.574,
+      "show": "世界石投げ選手権大会での不正行為スキャンダル",
+      "part": "news:3"
+    },
+    {
+      "start": 39.924,
+      "end": 51.273,
+      "show": "スコットランド西部のイースデール島で開催される世界ストーンスキミング選手権はユニークな競技として知られていますが、近年発生した不正疑惑でも注目を集めています。",
+      "part": "news:3"
+    },
+    {
+      "start": 52.023,
+      "end": 60.887,
+      "show": "宝くじに当せんしたら何にお金を使うのか？所得によって異なる当せん金の使い道が研究によって明らかに",
+      "part": "news:4"
+    },
+    {
+      "start": 61.237,
+      "end": 70.283,
+      "show": "年末ジャンボ宝くじの当せん番号が発表され、「もし高額当選したら何にお金を使おうか」と夢をふくらませていた人もいるはず。",
+      "part": "news:4"
+    },
+    {
+      "start": 71.033,
+      "end": 76.921,
+      "show": "詳解 筑波大学学園祭を支えた生配信インフラの全貌",
+      "part": "news:5"
+    },
+    {
+      "start": 77.271,
+      "end": 85.665,
+      "show": "この記事はjsys･kosen-2 Advent Calendarの13日目です。",
+      "part": "news:5"
+    },
+    {
+      "start": 86.565,
+      "end": 88.667,
+      "show": "以上、今朝のニュースでした。",
+      "part": "closing"
+    }
+  ],
+  "segments": [
+    {
+      "kind": "opening",
+      "index": -1,
+      "start": 0.0,
+      "end": 6.83
+    },
+    {
+      "kind": "news",
+      "index": 0,
+      "start": 6.83,
+      "end": 29.295
+    },
+    {
+      "kind": "news",
+      "index": 1,
+      "start": 29.295,
+      "end": 32.349
+    },
+    {
+      "kind": "news",
+      "index": 2,
+      "start": 32.349,
+      "end": 34.913
+    },
+    {
+      "kind": "news",
+      "index": 3,
+      "start": 34.913,
+      "end": 52.023
+    },
+    {
+      "kind": "news",
+      "index": 4,
+      "start": 52.023,
+      "end": 71.033
+    },
+    {
+      "kind": "news",
+      "index": 5,
+      "start": 71.033,
+      "end": 86.565
+    },
+    {
+      "kind": "closing",
+      "index": -1,
+      "start": 86.565,
+      "end": 88.667
+    }
+  ],
+  "seconds": 91.7,
+  "made_at": "2027-01-02T02:05:50.411578+00:00"
+}
